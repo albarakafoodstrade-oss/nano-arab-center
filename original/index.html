@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تعلّم النانو تكنولوجي | المركز العربي للنانو تكنولوجي</title>
+<meta name="description" content="ادخل عالم النانو: كورسات لطلاب الجامعات والباحثين وطلاب الثانوية والأطفال. المركز العربي للنانو تكنولوجي.">
+<style>
+:root{--bg:#060d24;--navy:#0b1f3f;--cyan:#27e0d6;--violet:#8b5cf6;--gold:#ffc83d;--pink:#ff6ba6;--wa:#1faa59;--ink:#13233a}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;color:var(--ink);line-height:1.85;font-size:17px;background:#fff;overflow-x:hidden}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px}
+a{color:inherit}
+/* top bar */
+.bar{position:fixed;top:0;right:0;left:0;height:56px;z-index:50;background:rgba(6,13,36,.82);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:space-between;padding:0 12px;color:#fff}
+.bar b{font-size:15px;line-height:1.2}
+.kidbtn{white-space:nowrap}.bar b{font-size:13px}.langb{font-family:inherit;background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7);border-radius:20px;padding:4px 12px;font-weight:700;cursor:pointer;margin-inline:8px;font-size:14px}.kidbtn{display:flex;align-items:center;gap:6px;background:linear-gradient(135deg,var(--gold),var(--pink));color:#2b1a00;font-weight:800;text-decoration:none;border-radius:30px;padding:6px 14px 6px 10px;font-size:15px;animation:bob 2.2s ease-in-out infinite}
+.kidbtn svg{width:26px;height:26px}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;background:radial-gradient(circle at 30% 20%,#17306a,var(--bg) 70%);color:#fff;display:flex;align-items:center;text-align:center;overflow:hidden;padding-top:56px}
+#cv{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;padding-top:20px;padding-bottom:40px}
+.org{font-size:14px;letter-spacing:.4px;color:var(--cyan)}
+h1{font-size:34px;line-height:1.45;margin:10px 0 12px;font-weight:800}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--cyan),var(--violet),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:600px;margin:0 auto 22px;opacity:.95;font-size:18px}
+.btn{display:inline-block;background:var(--wa);color:#fff;text-decoration:none;font-weight:800;padding:14px 28px;border-radius:50px;font-size:18px;border:0;cursor:pointer;font-family:inherit;box-shadow:0 6px 20px rgba(31,170,89,.45)}
+.btn.pulse{animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(31,170,89,.6)}70%{box-shadow:0 0 0 16px rgba(31,170,89,0)}100%{box-shadow:0 0 0 0 rgba(31,170,89,0)}}
+.btn.ghost{background:transparent;border:2px solid var(--cyan);color:var(--cyan);box-shadow:none;margin-top:12px;padding:10px 24px;font-size:16px}
+.scroll{position:absolute;bottom:14px;right:0;left:0;text-align:center;color:var(--cyan);font-size:13px;animation:bob 2s infinite}
+/* sections */
+section{padding:44px 0}
+h2{font-size:26px;line-height:1.5;margin:0 0 10px;color:var(--navy)}
+.sub{margin:0 0 20px;color:#4a5b70}
+.dark{background:var(--bg);color:#fff}.dark h2{color:#fff}.dark .sub{color:#aebbd6}
+/* chooser */
+.pick{display:grid;grid-template-columns:1fr;gap:12px;margin-bottom:16px}
+.pbtn{font-family:inherit;border:2px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#fff;border-radius:18px;padding:14px 16px;text-align:start;cursor:pointer;display:flex;gap:14px;align-items:center;transition:.25s}
+.pbtn svg{width:46px;height:46px;flex:none}
+.pbtn b{display:block;font-size:19px}.pbtn small{color:#aebbd6;font-size:14px}
+.pbtn.on,.pbtn:hover{border-color:var(--cyan);background:rgba(39,224,214,.14);transform:translateY(-2px)}
+.panel{display:none;background:#fff;color:var(--ink);border-radius:20px;padding:20px;animation:pop .45s}
+.panel.show{display:block}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.panel h3{margin:0 0 8px;font-size:21px;color:var(--navy)}
+.bl{list-style:none;margin:0 0 14px;padding:0}.bl li{padding:3px 0;font-size:16px}.bl li:before{content:"★ ";color:var(--gold)}
+/* apps */
+.apps{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.app{background:#f1f6fb;border-radius:16px;padding:14px;cursor:pointer;border:2px solid transparent;transition:.25s;font-family:inherit;text-align:start;color:var(--ink)}
+.app svg{width:38px;height:38px;display:block;margin-bottom:4px}
+.app b{display:block;font-size:16px}
+.app p{display:none;margin:6px 0 0;font-size:14px;line-height:1.7}
+.app.open{grid-column:1/-1;border-color:var(--cyan);background:#e8fbfa}.app.open p{display:block}
+/* kids */
+.kids{background:linear-gradient(170deg,#fff3c4,#ffd9ec 55%,#d9f3ff);position:relative;overflow:hidden}
+.kids h2{color:#5b2a86}
+.zoom{background:#fff;border-radius:22px;padding:16px;box-shadow:0 8px 24px rgba(91,42,134,.15);text-align:center}
+.stage{height:150px;display:flex;align-items:center;justify-content:center}
+.dot{border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,var(--violet));transition:all .6s cubic-bezier(.3,1.5,.5,1);box-shadow:0 0 24px var(--violet)}
+.steps{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:8px 0}
+.step{font-family:inherit;border:0;background:#efe6ff;color:#4b2a86;border-radius:20px;padding:6px 14px;font-weight:700;cursor:pointer;font-size:15px}
+.step.on{background:#5b2a86;color:#fff}
+.zinfo{min-height:62px;font-size:17px}
+.flips{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}
+.flip{perspective:700px;height:150px;cursor:pointer}
+.fi{position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}
+.flip.f .fi{transform:rotateY(180deg)}
+.fa,.fb{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;padding:12px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700}
+.fa{background:linear-gradient(135deg,var(--violet),var(--pink));color:#fff;font-size:18px}
+.fb{background:#fff;color:var(--ink);transform:rotateY(180deg);font-size:14px;line-height:1.6;border:2px solid var(--violet)}
+.float1,.float2{position:absolute;border-radius:50%;opacity:.5;animation:fl 7s ease-in-out infinite}
+.float1{width:90px;height:90px;background:var(--gold);top:20px;left:-30px}
+.float2{width:60px;height:60px;background:var(--cyan);bottom:40px;right:-20px;animation-delay:2s}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-22px)}}
+.kids .wrap{position:relative}
+/* course */
+.chips{list-style:none;margin:0 0 6px;padding:0}.chips li{display:inline-block;background:#eef3fa;border-radius:20px;padding:3px 14px;margin:4px 0 4px 6px;font-size:15px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+.card{background:#f1f6fb;border-radius:14px;padding:12px 14px}.card b{display:block;color:#0e8f8a;font-size:14px}
+.note{background:#fff8e1;border-radius:10px;padding:10px 14px;font-size:16px;margin:12px 0}
+.counts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;margin-top:18px}
+.counts b{display:block;font-size:30px;color:var(--cyan)}.counts span{font-size:13px;color:#aebbd6}
+.cta{background:linear-gradient(135deg,var(--navy),#17306a);color:#fff;text-align:center}.cta h2{color:#fff}
+footer{background:#040918;color:#8fa3bf;text-align:center;padding:18px;font-size:14px}
+.float{position:fixed;bottom:14px;left:14px;background:var(--wa);color:#fff;text-decoration:none;padding:12px 18px;border-radius:50px;font-weight:800;font-size:16px;box-shadow:0 4px 14px rgba(0,0,0,.35);z-index:50}
+body{padding-bottom:0}.noanim .hero{min-height:760px}.noanim *{animation:none!important}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.rv.in,.noanim .rv{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+.alt2{background:#eef4fa}.dark2{background:#0b1f3f;color:#fff}.dark2 h2{color:#fff}.dark2 .sub{color:#aebbd6}
+.cards3{display:grid;grid-template-columns:1fr;gap:12px;margin-bottom:14px}.c3{background:#fff;border:1px solid #d6e5ea;border-radius:16px;padding:14px 16px}.c3 b{display:block;color:#0e8f8a;font-size:18px;margin-bottom:4px}.c3 p{margin:0;font-size:15.5px;line-height:1.75;color:#13233a}
+.slider{background:#0b1f3f;color:#fff;border-radius:18px;padding:16px;margin:14px 0}.slider input{width:100%;accent-color:#27e0d6;margin:6px 0}.big2{font-size:26px;color:#27e0d6;font-weight:800}.slider b{color:#27e0d6}
+.tbs{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:10px}.tb{font-family:inherit;white-space:nowrap;border:0;background:#dfe9f5;color:#0b1f3f;border-radius:22px;padding:7px 16px;font-weight:700;cursor:pointer;font-size:15px}.tb.on{background:#27e0d6}
+.tp{display:none;background:#fff;color:#13233a;border-radius:16px;padding:14px 16px;animation:pop .4s}.tp.show{display:block}.tp p{margin:0}
+@media(min-width:700px){.cards3{grid-template-columns:repeat(3,1fr)}}
+
+/* rich science visuals */
+.atom{position:absolute;width:150px;height:150px;opacity:.22;color:#27e0d6;animation:spin 28s linear infinite;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+section{position:relative;overflow:hidden}
+section>.wrap{position:relative;z-index:1}
+.hero{background:linear-gradient(180deg,rgba(6,13,36,.62),rgba(6,13,36,.9)),url(hero.jpg) center/cover,#060d24}
+.dark{background:linear-gradient(180deg,rgba(6,13,36,.9),rgba(10,31,63,.82)),url(spheres.jpg) center/cover,#060d24}
+.dark2{background:linear-gradient(180deg,rgba(6,13,36,.88),rgba(11,31,63,.9)),url(lab.jpg) center/cover,#0b1f3f}
+.sec-a{background:linear-gradient(160deg,#ffffff,#e6f4f6 60%,#e9e4fb),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100' viewBox='0 0 56 100'%3E%3Cpath d='M28 66L0 50V16L28 0l28 16v34zM28 100L0 84V66l28 16 28-16v18z' fill='none' stroke='%230e8f8a' stroke-opacity='.18' stroke-width='1.4'/%3E%3C/svg%3E")}
+.sec-a{background-blend-mode:normal}
+.alt2{background:linear-gradient(160deg,#eef4fa,#e3f3f1 55%,#ece6fb)}
+.alt2:before,.sec-a:before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100' viewBox='0 0 56 100'%3E%3Cpath d='M28 66L0 50V16L28 0l28 16v34zM28 100L0 84V66l28 16 28-16v18z' fill='none' stroke='%230e8f8a' stroke-opacity='.18' stroke-width='1.4'/%3E%3C/svg%3E");opacity:.9;pointer-events:none}
+section#apps{background:linear-gradient(180deg,#ffffff,#eaf5f8)}
+section#apps:before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100' viewBox='0 0 56 100'%3E%3Cpath d='M28 66L0 50V16L28 0l28 16v34zM28 100L0 84V66l28 16 28-16v18z' fill='none' stroke='%230e8f8a' stroke-opacity='.18' stroke-width='1.4'/%3E%3C/svg%3E");pointer-events:none}
+section#course{background:linear-gradient(160deg,#ffffff,#eef6fb 70%,#e9e4fb)}
+.cta{background:linear-gradient(135deg,rgba(11,31,63,.9),rgba(23,48,106,.82)),url(spheres.jpg) center/cover,#0b1f3f}
+.photo-band{height:230px;background:linear-gradient(180deg,rgba(6,13,36,.1),rgba(6,13,36,.75)),url(lab.jpg) center/cover;display:flex;align-items:flex-end;padding:0 0 18px;color:#fff;position:relative}
+.photo-band .wrap{position:relative;z-index:1}
+.photo-band h2{color:#fff;border:0;padding:0;margin:0;font-size:22px;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.photo-band small{display:block;opacity:.9}
+.glass{background:rgba(255,255,255,.92);backdrop-filter:blur(4px)}
+.c3,.app,.card{box-shadow:0 4px 16px rgba(14,60,100,.08)}
+.panel{box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.a1{top:-30px;left:-40px}.a2{bottom:-50px;right:-40px;color:#0e8f8a;opacity:.18;animation-duration:40s}
+.e1{transform-origin:60px 60px;animation:spin 6s linear infinite}.e2{transform-origin:60px 60px;animation:spin 9s linear infinite reverse}.e3{transform-origin:60px 60px;animation:spin 12s linear infinite}
+@media(min-width:700px){h1{font-size:48px}.pick{grid-template-columns:repeat(2,1fr)}.apps{grid-template-columns:repeat(3,1fr)}.flips{grid-template-columns:repeat(4,1fr)}}
+</style>
+<script src="i18n.js"></script>
+</head>
+<body>
+<div class="bar"><b>المركز العربي للنانو تكنولوجي<br><span dir="ltr" style="font-weight:400;font-size:12px;opacity:.8">Arab Center for Nanotechnology</span></b>
+<button id="lang" class="langb">EN</button><a class="kidbtn" href="kids.html" aria-label="انتقل لقسم الأطفال"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="#fff"/><circle cx="14" cy="17" r="2.6" fill="#2b1a00"/><circle cx="26" cy="17" r="2.6" fill="#2b1a00"/><path d="M11 24q9 9 18 0" stroke="#2b1a00" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M20 2q4-3 7 1" stroke="#ff6ba6" stroke-width="3" fill="none" stroke-linecap="round"/></svg>ركن الصغار</a></div>
+
+<header class="hero"><canvas id="cv"></canvas>
+<div class="wrap">
+<div class="org">اكتشف عالم النانو</div>
+<h1>عالم أصغر من أن تراه العين... <em>وهو اللي بيصنع مستقبلك</em></h1>
+<p class="lead">من الدواء للشرائح الإلكترونية، ومن الزراعة للطاقة. تكنولوجيا النانو بتغيّر كل حاجة حوالينا. ابدأ رحلتك فيها دلوقتي، سواء كنت طالب أو خريج أو باحث.</p>
+<a class="btn pulse" href="#who">اختار طريقك</a><br>
+<a class="btn ghost" href="#course">تفاصيل الكورس</a>
+</div><div class="scroll">▼</div></header>
+
+<section class="dark" id="who"><svg class="atom a1" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="60" cy="60" rx="52" ry="19"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(60 60 60)"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(120 60 60)"/></g><circle cx="60" cy="60" r="8" fill="currentColor"/><circle class="e1" cx="112" cy="60" r="4.5" fill="currentColor"/><circle class="e2" cx="34" cy="105" r="4.5" fill="currentColor"/><circle class="e3" cx="34" cy="15" r="4.5" fill="currentColor"/></svg><div class="wrap">
+<h2 class="rv">اختار مسارك</h2><p class="sub rv">اختار وهنوريك إيه اللي النانو هيفيدك بيه.</p>
+<div class="pick rv">
+<button class="pbtn" data-p="student"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#8b5cf6"/><path d="M8 20l16-8 16 8-16 8z" fill="#fff"/><path d="M14 25v8q10 6 20 0v-8" fill="none" stroke="#fff" stroke-width="3"/></svg><span><b>طالب (ثانوي / جامعة)</b><small>اختار تخصصك وابدأ بدري</small></span></button>
+<button class="pbtn" data-p="pro"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27e0d6"/><path d="M19 8h10M21 8v12l-9 15q-1 4 3 4h18q4 0 3-4l-9-15V8" fill="#fff" stroke="#0b1f3f" stroke-width="2.5" stroke-linejoin="round"/></svg><span><b>باحث / خريج / متخصص</b><small>مجال جديد للبحث والابتكار</small></span></button>
+</div>
+<div class="panel" id="p-student"><h3>ابدأ بدري واختار صح</h3>
+<ul class="bl"><li>اكتشاف تخصصات علمية جديدة قبل اختيار الكلية.</li><li>فهم العلاقة بين الفيزياء والكيمياء والأحياء والتطبيقات التكنولوجية.</li><li>تنمية التفكير العلمي والتحليلي واكتشاف الميول مبكرًا.</li><li>معرفة علمية حديثة تضيف قيمة إلى التخصص الجامعي وتجهزك لسوق العمل.</li></ul>
+<a class="btn wa" data-t="طالب" href="#">سجّل على واتساب</a></div>
+<div class="panel" id="p-pro"><h3>مجال جديد قدامك</h3>
+<ul class="bl"><li>اكتشاف مجالات بحثية جديدة ومتطورة.</li><li>تعلم مفاهيم وتقنيات تحضير المواد النانوية وتوصيفها.</li><li>تصميم التجارب العلمية وتحليل نتائجها.</li><li>دعم الأبحاث متعددة التخصصات وتحويل الأفكار إلى تطبيقات عملية.</li></ul>
+<a class="btn wa" data-t="باحث" href="#">سجّل على واتساب</a></div>
+</div></section>
+
+<section id="apps"><div class="wrap">
+<h2 class="rv">النانو حواليك في كل حتة</h2><p class="sub rv">دوس على أي مجال وشوف النانو بيعمل فيه إيه.</p>
+<div class="apps rv" id="apps-grid"></div>
+</div></section>
+
+
+
+<section class="sec-a"><svg class="atom a2" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="60" cy="60" rx="52" ry="19"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(60 60 60)"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(120 60 60)"/></g><circle cx="60" cy="60" r="8" fill="currentColor"/><circle class="e1" cx="112" cy="60" r="4.5" fill="currentColor"/><circle class="e2" cx="34" cy="105" r="4.5" fill="currentColor"/><circle class="e3" cx="34" cy="15" r="4.5" fill="currentColor"/></svg><div class="wrap"><h2 class="rv">ليه النانو مختلف؟</h2><p class="sub rv">لما المادة تصغر لحجم النانو، قواعد اللعبة بتتغير.</p><div class="cards3 rv"><div class="c3"><b>سطح أكبر</b><p>كل ما الجسيم يصغر، نسبة سطحه لحجمه تزيد. ده بيخلي المادة أكثر تفاعلًا وبيحسّن المحفزات.</p></div><div class="c3"><b>الكم بيتحكم</b><p>على مقياس النانو، تأثيرات ميكانيكا الكم تبدأ تسيطر على سلوك المادة.</p></div><div class="c3"><b>قوى مختلفة</b><p>الجاذبية بتبقى ضعيفة جدًا بين الجسيمات الصغيرة، والقوى الكهرومغناطيسية هي اللي بتسيطر.</p></div></div><div class="slider rv"><p><b>جرّب بنفسك: صغّر الجسيم</b></p><input type="range" id="rr" min="1" max="100" value="100" step="1" aria-label="radius"><p>نصف القطر: <b id="rv">100</b> نانومتر<br>نسبة السطح إلى الحجم (3 ÷ نصف القطر): <b id="sv">0.03</b><br><span class="big2">×<b id="sx">1</b></span> أكبر من جسيم نصف قطره 100 نانومتر</p></div><div class="note rv">مثال من الذهب: جسيم نصف قطره 12.5 نانومتر فيه حوالي 10% من الذرات على السطح، ولما يبقى 5 نانومتر يوصل لحوالي 25%.</div></div></section><section class="alt2"><div class="wrap"><h2 class="rv">الخواص بتتغير مع الحجم</h2><p class="sub rv">دوس على نوع الخاصية وشوف إيه اللي بيتغير.</p><div class="tabs rv" id="t-props"><div class="tbs"><button class="tb on" data-i="0">بصرية</button><button class="tb" data-i="1">حرارية</button><button class="tb" data-i="2">ميكانيكية</button><button class="tb" data-i="3">كيميائية</button><button class="tb" data-i="4">كهربائية</button><button class="tb" data-i="5">مغناطيسية</button></div><div class="tp show"><p>الذهب العادي لونه أصفر، لكن جسيمات الذهب النانوية (10 إلى 100 نانومتر) في سائل بتظهر بلون أحمر لامع. السبب إن حركة الإلكترونات بتبقى محدودة فبتتفاعل مع الضوء بشكل مختلف. وكمان أكسيد الزنك وثاني أكسيد التيتانيوم بحجم النانو بيحجبوا الأشعة فوق البنفسجية، فبيتستخدموا في واقيات الشمس ومستحضرات التجميل. أكسيد الزنك بالحجم الكبير بيشتت الضوء المرئي فيظهر أبيض، لكن بحجم النانو بيبقى أصغر بكتير من الطول الموجي للضوء المرئي فمبيشتتوش وبيبان شفاف.</p></div><div class="tp"><p>درجة الانصهار بتقل بشكل ملحوظ لما حجم الجسيم يقل عن 5 نانومتر، لأن ذرات السطح محتاجة طاقة أقل عشان تتحرك. وأنابيب الكربون النانوية موصلة للحرارة أفضل من الألماس بحوالي الضعف.</p></div><div class="tp"><p>غالبًا الخواص الميكانيكية بتتحسن: معامل يونج وقوة الشد أعلى (لحد 4 أضعاف)، والتشوه اللدن أقل، لكن المادة ممكن تبقى أكثر هشاشة. والتراكيب الأصغر فيها عيوب سطحية أقل.</p></div><div class="tp"><p>نسبة السطح إلى الحجم العالية بتخلي التفاعلات الكيميائية أسرع بكتير.</p></div><div class="tp"><p>التركيب الإلكتروني للمواد النانوية مختلف عن المادة الكبيرة، وكثافة مستويات الطاقة بتتغير، والحصر الكمي (Quantum confinement) بيعدّل الخواص الكهربائية.</p></div><div class="tp"><p>العزم المغناطيسي للجسيمات النانوية أقل بكتير من نفس المادة بالحجم الكبير. والعناقيد الصغيرة اللي فيها مجال مغناطيسي واحد بتتبع المجال المطبَّق بسهولة (superparamagnetism).</p></div></div></div></section><div class="photo-band"><div class="wrap"><h2>من المعمل إلى التطبيق</h2></div></div>
+<section><div class="wrap"><h2 class="rv">أنواع المواد النانوية</h2><p class="sub rv">المادة النانوية مش لازم تكون صغيرة جدًا: ممكن تكون سطح كبير أو سلك طويل سُمكه بالنانومتر.</p><div class="cards3 rv"><div class="c3"><b>طبقات</b><p>أغشية رقيقة وطلاءات سطحية سُمكها بالنانومتر (بُعد واحد بمقياس النانو).</p></div><div class="c3"><b>أسلاك وأنابيب</b><p>الأسلاك النانوية والأنابيب النانوية (بُعدان بمقياس النانو).</p></div><div class="c3"><b>جسيمات</b><p>جسيمات نانوية، وغرويات، ونقاط كمية، وهي جسيمات صغيرة من أشباه الموصلات (ثلاثة أبعاد بمقياس النانو).</p></div></div></div></section><section class="alt2"><div class="wrap"><h2 class="rv">إزاي بنصنّع المواد النانوية؟</h2><div class="cards3 rv"><div class="c3"><b>طرق فيزيائية</b><p>الطحن الميكانيكي عالي الطاقة: كرات بتدور جوه أسطوانة وبتكسّر المادة لبلورات نانوية. وكمان البلازما والليزر النبضي.</p></div><div class="c3"><b>طرق كيميائية</b><p>زي تقنية سول-جل (Sol-gel) والترسيب الكيميائي من البخار (CVD).</p></div><div class="c3"><b>التخليق الأخضر</b><p>تحضير الجسيمات النانوية بطرق أقرب للبيئة (Green synthesis)، ومنها التحضير الأخضر لأكسيد الزنك النانوي (ZnO).</p></div></div><h2 class="rv">إزاي نشوف ونقيس النانو؟</h2><div class="cards3 rv"><div class="c3"><b dir="ltr">XRD</b><p>حيود الأشعة السينية: بيعتمد على قانون براج (Bragg) لمعرفة التركيب البلوري للعينة.</p></div><div class="c3"><b dir="ltr">SEM / TEM</b><p>مجاهر إلكترونية لفحص شكل وحجم المواد النانوية.</p></div><div class="c3"><b dir="ltr">STM</b><p>المجهر النفقي الماسح: بيمسح السطح عن طريق قياس التغير في التيار النفقي بين السن والسطح. اخترع سنة 1981.</p></div><div class="c3"><b dir="ltr">FTIR</b><p>من أجهزة التحليل اللي بيتناولها الكورس.</p></div></div></div></section><section class="dark2"><svg class="atom a1" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="60" cy="60" rx="52" ry="19"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(60 60 60)"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(120 60 60)"/></g><circle cx="60" cy="60" r="8" fill="currentColor"/><circle class="e1" cx="112" cy="60" r="4.5" fill="currentColor"/><circle class="e2" cx="34" cy="105" r="4.5" fill="currentColor"/><circle class="e3" cx="34" cy="15" r="4.5" fill="currentColor"/></svg><div class="wrap"><h2 class="rv">النانو في الحياة: تفاصيل أكتر</h2><p class="sub rv">اختار مجال وشوف أمثلة من التطبيقات.</p><div class="tabs rv" id="t-apps"><div class="tbs"><button class="tb on" data-i="0">الطب</button><button class="tb" data-i="1">المنسوجات</button><button class="tb" data-i="2">البيئة والمياه</button><button class="tb" data-i="3">الزراعة</button><button class="tb" data-i="4">الطاقة والصناعة</button></div><div class="tp show"><ul class="bl"><li>توصيل الدواء لمكان محدد: أدوية ذكية تستهدف مستضدات معينة، وجسيمات مغناطيسية تحمل الدواء لمكان الورم بمجال مغناطيسي.</li><li>الكشف المبكر: أنابيب الكربون النانوية وجسيمات الذهب وأسلاك السيليكون النانوية للكشف عن السرطان والفيروسات والجينات.</li><li>الكشف الجيني بأسلاك السيليكون ممكن يتم بدون PCR، فوقت الكشف بيقل.</li><li>التصوير: النقاط الكمية بتتحط كعلامات على الجزيئات عشان نتتبعها.</li><li>الأجهزة الأصغر من 50 نانومتر تدخل معظم الخلايا، والأصغر من 20 نانومتر تعدّي من الأوعية الدموية.</li></ul></div><div class="tp"><ul class="bl"><li>أقمشة ذاتية التنظيف: بتمنع الماء والأوساخ إنها تفضل على السطح.</li><li>ألياف طاردة للماء.</li><li>خصائص مضادة للبكتيريا من خلال طلاء بالفضة النانوية.</li><li>أقمشة مقاومة للتجعيد ومقاومة للاشتعال (الألياف بتتشبع بأكسيد الزنك اللي بيقلل القابلية للاشتعال).</li></ul></div><div class="tp"><ul class="bl"><li>حساسات نانوية لمراقبة تلوث الهواء بشكل مستمر.</li><li>حساسات النقاط الكمية للكشف عن أيونات المعادن الثقيلة.</li><li>معالجة مياه الصرف: فلاتر نانوية، وأنابيب وألياف نانوية، وأغشية سيراميك بطبقة زيوليت.</li><li>مواد مضادة للميكروبات وإزالة سمّية الملوثات.</li></ul></div><div class="tp"><ul class="bl"><li>الأسمدة النانوية: حوالي 35 إلى 40% من إنتاجية المحاصيل بتعتمد على الأسمدة.</li><li>أنواعها تشمل: الزيوليت النانوي المسامي، وسماد الزنك النانوي، ومبيدات الأعشاب والآفات النانوية، وأنابيب الكربون، والبورون النانوي.</li></ul></div><div class="tp"><ul class="bl"><li>خلايا شمسية: الأغشية الرقيقة والخلايا الحساسة للصبغة والنقاط الكمية.</li><li>خلايا وقود الأكسيد الصلب وخلايا الوقود الحيوية.</li><li>الصناعة الكيميائية: مواد حشو وطلاءات وسوائل مغناطيسية.</li><li>السيارات: تصميمات أخف وطلاء ومحفزات وحساسات.</li><li>الإلكترونيات: ذاكرة بيانات وشاشات وليزر وألياف زجاجية.</li></ul></div></div><div class="note rv" style="color:#13233a">الاستخدام الآمن مهم: الكورس بيتناول إجراءات السلامة، والمخاطر المحتملة للمواد النانوية موضوع بيتدرس.</div></div></section>
+<section class="dark"><div class="wrap">
+<h2 class="rv">ليه تبدأ النانو دلوقتي؟</h2>
+<p class="rv" style="color:#d5def0">لأن المستقبل أصبح يعتمد على العلوم المتقدمة، ولأن التخصصات العلمية لم تعد منفصلة عن بعضها، بل أصبحت تتكامل لإنتاج ابتكارات وحلول جديدة لمشكلات العالم. لا تنتظر حتى تصبح تكنولوجيا النانو جزءًا أساسيًا من تخصصك لتبدأ في تعلمها، بل ابدأ اليوم لتكون أكثر استعدادًا لعلوم وتحديات الغد.</p>
+<div class="counts rv"><div><b data-n="100">0</b><span>نانومتر: أقصى حجم تقريبي للمواد النانوية</span></div><div><b data-n="7">0</b><span>محاور في البرنامج</span></div><div><b data-n="10">0</b><span>مجالات عمل يخدمها الكورس</span></div></div>
+</div></section>
+
+<section id="course"><div class="wrap">
+<h2 class="rv">كورس النانوتكنولوجي وتطبيقاته<br><span dir="ltr" style="font-size:17px;color:#4a5b70">Nanotechnology and Its Applications</span></h2>
+<h3>الفئات المستهدفة</h3>
+<ul class="chips"><li>طلاب البكالوريوس والدراسات العليا</li><li>خريجو الكليات العلمية</li><li>أساتذة الجامعات والباحثون</li><li>المهتمون بعلم النانو</li></ul>
+<ul class="chips"><li>الهندسة</li><li>العلوم</li><li>الطب</li><li>الصيدلة</li><li>الزراعة</li><li>البيئة</li><li>طب الأسنان</li><li>الصناعة</li><li>الطاقة</li><li>المياه</li></ul>
+<h3 style="margin-top:16px">محاور البرنامج</h3>
+<ul class="bl"><li>مقدمة شاملة في علم النانو والمواد النانومترية</li><li>الخصائص الفيزيائية والكيميائية والبصرية والكهربائية والميكانيكية</li><li>طرق تحضير الجسيمات النانومترية (شرح + فيديوهات + تطبيق عملي)</li><li>أهم أجهزة القياس والتحليل (<span dir="ltr">XRD – SEM – TEM – FTIR</span>)</li><li>تطبيقات النانو في الطب والصيدلة، الزراعة ومعالجة التربة، تحلية ومعالجة المياه، الطاقة والصناعة والاتصالات، الصناعات الغذائية</li><li>إجراءات السلامة والأمان</li><li>آفاق النانوتكنولوجي المستقبلية</li></ul>
+<div class="note">الجزء الأول إجباري، وباقي الأجزاء اختيارية حسب التخصص والرغبة.</div>
+<h3>مميزات الكورس</h3>
+<ul class="bl"><li>شهادة من Arab Center for Nanotechnology</li><li>الحصول على المحاضرات كاملة (PowerPoint)</li><li>تأهيل عملي وعلمي لسوق العمل</li><li>أساس قوي للبحث العلمي في مجال النانو</li><li>تدريب عملي على تحضير مواد نانومترية مختارة</li></ul>
+<div class="info"><div class="card"><b>نظام التدريب</b>حضوري</div><div class="card"><b>مدة الكورس</b>تُحدد لاحقًا</div><div class="card"><b>السعر</b>تواصل معنا</div><div class="card"><b>المحاضر</b>Prof. Abdulsalam Almuhamady</div></div>
+</div></section>
+
+<section class="cta"><svg class="atom a2" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="60" cy="60" rx="52" ry="19"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(60 60 60)"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(120 60 60)"/></g><circle cx="60" cy="60" r="8" fill="currentColor"/><circle class="e1" cx="112" cy="60" r="4.5" fill="currentColor"/><circle class="e2" cx="34" cy="105" r="4.5" fill="currentColor"/><circle class="e3" cx="34" cy="15" r="4.5" fill="currentColor"/></svg><div class="wrap">
+<h2>ابدأ رحلتك في عالم النانو</h2>
+<p>استثمر في معرفتك، ووسّع آفاقك العلمية. من طالب الثانوية إلى الباحث الجامعي، ومن محب العلوم إلى الطبيب والمهندس والصيدلي؛ عالم النانو يفتح أمامك أبوابًا جديدة للتعلم والبحث والابتكار.</p>
+<a class="btn pulse wa" data-t="" href="#">للتسجيل: <span dir="ltr">01032883236</span></a></div></section>
+<footer><a href="kids.html" style="color:#ffc83d">صفحة الأطفال وأولياء الأمور</a><br>© المركز العربي للنانو تكنولوجي — Arab Center for Nanotechnology</footer>
+<a class="float wa" data-t="" href="#">احجز عبر واتساب</a>
+
+<script>
+(function(){
+var NUM='201032883236';
+function wa(t){return NANO.wa(t)}
+document.querySelectorAll('.wa').forEach(function(a){a.href=wa(a.dataset.t||'');});
+// chooser
+var btns=document.querySelectorAll('.pbtn');
+btns.forEach(function(b){b.addEventListener('click',function(){
+ btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+ document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('show')});
+ var p=document.getElementById('p-'+b.dataset.p);p.classList.add('show');
+ p.scrollIntoView({behavior:'smooth',block:'nearest'});});});
+// apps
+var apps=[["الطب والصيدلة","M12 4v16M4 12h16","تساهم في تطوير أنظمة توصيل الأدوية، وتحسين وسائل التشخيص، وتطوير المواد الطبية والتقنيات العلاجية الحديثة."],
+["الهندسة والتكنولوجيا","M4 8h16v8H4zM8 4v4M12 4v4M16 4v4M8 16v4M12 16v4M16 16v4","تدخل في تطوير المعالجات الإلكترونية، والمواد الذكية، والروبوتات، وأجهزة الاستشعار والتقنيات المتقدمة."],
+["الزراعة والغذاء","M12 21V10M12 10q-6 0-7-6 6 0 7 6zM12 13q6 0 7-6-6 0-7 6z","تفتح آفاقًا لتطوير الأسمدة النانوية، وتحسين كفاءة استخدام المياه، وتطوير حلول حديثة لحفظ الأغذية وتحسين جودتها."],
+["الطاقة والبيئة","M13 3L5 14h6l-1 7 8-11h-6z","تساهم في تطوير الخلايا الشمسية والبطاريات، وتحسين تقنيات تخزين الطاقة وتنقية المياه ومكافحة التلوث."],
+["الصناعة والمواد","M3 20h18M5 20V9l5 3V9l5 3V6h4v14","تساعد في ابتكار مواد أخف وزنًا وأكثر قوة ومتانة، وتطوير منتجات صناعية ذات خصائص مميزة."],
+["مستحضرات التجميل","M12 3q5 6 5 10a5 5 0 0 1-10 0q0-4 5-10z","تدخل في تطوير بعض منتجات العناية بالبشرة والشعر وواقيات الشمس وتحسين أنظمة توصيل المكونات الفعالة."]];
+var g=document.getElementById('apps-grid');
+apps.forEach(function(a){var d=document.createElement('button');d.className='app';
+ d.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="#0e8f8a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+a[1]+'"/></svg><b>'+a[0]+'</b><p>'+a[2]+'</p>';
+ d.onclick=function(){var o=d.classList.contains('open');g.querySelectorAll('.app').forEach(function(x){x.classList.remove('open')});if(!o)d.classList.add('open');};g.appendChild(d);});
+document.addEventListener('DOMContentLoaded',function(){});
+// tabs
+document.querySelectorAll('.tabs').forEach(function(t){var bs=t.querySelectorAll('.tb'),ps=t.querySelectorAll('.tp');bs.forEach(function(b,i){b.onclick=function(){bs.forEach(function(x){x.classList.remove('on')});ps.forEach(function(x){x.classList.remove('show')});b.classList.add('on');ps[i].classList.add('show');};});});
+// slider
+(function(){var r=document.getElementById('rr');if(!r)return;function u(){var v=+r.value;document.getElementById('rv').textContent=v;document.getElementById('sv').textContent=(3/v).toFixed(2);var x=100/v;document.getElementById('sx').textContent=(x%1?x.toFixed(1):x);}r.oninput=u;u();})();
+// reveal + counters
+var q=location.search.indexOf('shot')>-1;
+if(q){document.documentElement.classList.add('noanim');document.body.classList.add('noanim');document.querySelectorAll('[data-n]').forEach(function(c){c.textContent=c.dataset.n});}
+else if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(e.target)}})},{threshold:.15});
+ document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});}
+else{document.body.classList.add('noanim')}
+function count(c){var n=+c.dataset.n,i=0,t=setInterval(function(){i+=Math.ceil(n/30);if(i>=n){i=n;clearInterval(t)}c.textContent=i},40)}
+// hero canvas: floating nano spheres
+var cv=document.getElementById('cv'),cx=cv.getContext('2d'),W,H,P=[];
+function rs(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight}
+rs();window.addEventListener('resize',rs);
+for(var i=0;i<34;i++)P.push({x:Math.random()*W,y:Math.random()*H,r:3+Math.random()*9,vx:(Math.random()-.5)*.5,vy:(Math.random()-.5)*.5,h:Math.random()<.5?175:265});
+function draw(){cx.clearRect(0,0,W,H);
+ for(var i=0;i<P.length;i++){var a=P[i];a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1;
+  for(var j=i+1;j<P.length;j++){var b=P[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<110){cx.strokeStyle='rgba(39,224,214,'+(1-d/110)*.4+')';cx.lineWidth=1;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke();}}
+  var gr=cx.createRadialGradient(a.x-a.r/3,a.y-a.r/3,1,a.x,a.y,a.r*1.6);gr.addColorStop(0,'#fff');gr.addColorStop(.4,'hsl('+a.h+',90%,60%)');gr.addColorStop(1,'rgba(0,0,0,0)');
+  cx.fillStyle=gr;cx.beginPath();cx.arc(a.x,a.y,a.r*1.6,0,7);cx.fill();}
+ requestAnimationFrame(draw)}
+if(!window.matchMedia('(prefers-reduced-motion:reduce)').matches)draw();else{for(var k=0;k<1;k++)draw=null}
+})();
+</script>
+</body></html>

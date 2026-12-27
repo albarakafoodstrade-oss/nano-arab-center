@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>تعلّم النانو تكنولوجي | المركز العربي للنانو تكنولوجي</title>
-<meta name="description" content="ادخل عالم النانو: كورسات لطلاب الجامعات والباحثين وطلاب الثانوية والأطفال. المركز العربي للنانو تكنولوجي.">
+<title>النانوتكنولوجي وتحديات العصر | المركز العربي للنانو تكنولوجي</title>
+<meta name="description" content="برنامج تدريبي في النانوتكنولوجي وتطبيقاته: المستهدفون، والأجزاء الخمسة، وماذا يستفيد المتدرب. المركز العربي للنانو تكنولوجي.">
 <style>
 :root{--bg:#060d24;--navy:#0b1f3f;--cyan:#27e0d6;--violet:#8b5cf6;--gold:#ffc83d;--pink:#ff6ba6;--wa:#1faa59;--ink:#13233a}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -122,6 +122,18 @@ section#course{background:linear-gradient(160deg,#ffffff,#eef6fb 70%,#e9e4fb)}
 .a1{top:-30px;left:-40px}.a2{bottom:-50px;right:-40px;color:#0e8f8a;opacity:.18;animation-duration:40s}
 .e1{transform-origin:60px 60px;animation:spin 6s linear infinite}.e2{transform-origin:60px 60px;animation:spin 9s linear infinite reverse}.e3{transform-origin:60px 60px;animation:spin 12s linear infinite}
 @media(min-width:700px){h1{font-size:48px}.pick{grid-template-columns:repeat(2,1fr)}.apps{grid-template-columns:repeat(3,1fr)}.flips{grid-template-columns:repeat(4,1fr)}}
+
+/* v2 programme page additions (same palette, same card language) */
+.g2{display:grid;grid-template-columns:1fr;gap:12px}
+.gcard{background:#fff;color:var(--ink);border-radius:18px;padding:16px 18px;box-shadow:0 8px 22px rgba(0,0,0,.22)}
+.gcard .bl li{font-size:16px}
+.gcard .bl li:last-child{margin-bottom:0}
+.bl.num{counter-reset:bn;margin-bottom:0}
+.bl.num li{counter-increment:bn}
+.bl.num li:before{content:counter(bn) ".";color:var(--gold);font-weight:800;margin-inline-end:6px}
+.card a{overflow-wrap:anywhere;word-break:break-word;color:#0e8f8a}
+@media(max-width:520px){.info{grid-template-columns:1fr}}
+@media(min-width:700px){.g2{grid-template-columns:1fr 1fr}.tbs{flex-wrap:wrap;overflow-x:visible}}
 </style>
 <script src="i18n.js"></script>
 </head>
@@ -131,58 +143,111 @@ section#course{background:linear-gradient(160deg,#ffffff,#eef6fb 70%,#e9e4fb)}
 
 <header class="hero"><canvas id="cv"></canvas>
 <div class="wrap">
-<div class="org">اكتشف عالم النانو</div>
-<h1>عالم أصغر من أن تراه العين... <em>وهو اللي بيصنع مستقبلك</em></h1>
-<p class="lead">من الدواء للشرائح الإلكترونية، ومن الزراعة للطاقة. تكنولوجيا النانو بتغيّر كل حاجة حوالينا. ابدأ رحلتك فيها دلوقتي، سواء كنت طالب أو خريج أو باحث.</p>
-<a class="btn pulse" href="#who">اختار طريقك</a><br>
-<a class="btn ghost" href="#course">تفاصيل الكورس</a>
+<div class="org">المركز العربي للنانو تكنولوجي</div>
+<h1>النانوتكنولوجي <em>وتحديات العصر</em></h1>
+<p class="lead">برنامج تدريبي في علم النانو وتطبيقاته: الجزء النظري، وتحضير عملي لمواد نانومترية، والقياسات والتقييم، والتطبيقات، والسلامة والآفاق المستقبلية.</p>
+<a class="btn pulse" href="#audience">المستهدفون من البرنامج</a><br>
+<a class="btn ghost" href="#program">البرامج والمواد</a>
 </div><div class="scroll">▼</div></header>
 
-<section class="dark" id="who"><svg class="atom a1" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="60" cy="60" rx="52" ry="19"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(60 60 60)"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(120 60 60)"/></g><circle cx="60" cy="60" r="8" fill="currentColor"/><circle class="e1" cx="112" cy="60" r="4.5" fill="currentColor"/><circle class="e2" cx="34" cy="105" r="4.5" fill="currentColor"/><circle class="e3" cx="34" cy="15" r="4.5" fill="currentColor"/></svg><div class="wrap">
-<h2 class="rv">اختار مسارك</h2><p class="sub rv">اختار وهنوريك إيه اللي النانو هيفيدك بيه.</p>
-<div class="pick rv">
-<button class="pbtn" data-p="student"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#8b5cf6"/><path d="M8 20l16-8 16 8-16 8z" fill="#fff"/><path d="M14 25v8q10 6 20 0v-8" fill="none" stroke="#fff" stroke-width="3"/></svg><span><b>طالب (ثانوي / جامعة)</b><small>اختار تخصصك وابدأ بدري</small></span></button>
-<button class="pbtn" data-p="pro"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27e0d6"/><path d="M19 8h10M21 8v12l-9 15q-1 4 3 4h18q4 0 3-4l-9-15V8" fill="#fff" stroke="#0b1f3f" stroke-width="2.5" stroke-linejoin="round"/></svg><span><b>باحث / خريج / متخصص</b><small>مجال جديد للبحث والابتكار</small></span></button>
+<section class="dark" id="audience"><svg class="atom a1" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="60" cy="60" rx="52" ry="19"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(60 60 60)"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(120 60 60)"/></g><circle cx="60" cy="60" r="8" fill="currentColor"/><circle class="e1" cx="112" cy="60" r="4.5" fill="currentColor"/><circle class="e2" cx="34" cy="105" r="4.5" fill="currentColor"/><circle class="e3" cx="34" cy="15" r="4.5" fill="currentColor"/></svg><div class="wrap">
+<h2 class="rv">المستهدفون من البرنامج</h2>
+<p class="sub rv">أربع فئات، والمحتوى بيتبني على تخصص كل متدرب.</p>
+<div class="g2 rv">
+<div class="gcard"><b>طلاب الدراسات العليا وأساتذة الجامعات</b><p>العلوم، الطب، الصيدلة، الهندسة، الزراعة، البيئة، طب الأسنان... إلخ.</p></div>
+<div class="gcard"><b>طلاب البكالوريوس</b><p>في الكليات العلمية: العلوم، الطب، الصيدلة، الهندسة، الزراعة، البيئة، طب الأسنان.</p></div>
+<div class="gcard"><b>خريجو الكليات العلمية</b><p>من نفس التخصصات العلمية.</p></div>
+<div class="gcard"><b>الطلاب والمبتدئون والمهتمون بعلم النانو</b><p>والعاملون في التخصصات العلمية والبيئة والآثار.</p></div>
 </div>
-<div class="panel" id="p-student"><h3>ابدأ بدري واختار صح</h3>
-<ul class="bl"><li>اكتشاف تخصصات علمية جديدة قبل اختيار الكلية.</li><li>فهم العلاقة بين الفيزياء والكيمياء والأحياء والتطبيقات التكنولوجية.</li><li>تنمية التفكير العلمي والتحليلي واكتشاف الميول مبكرًا.</li><li>معرفة علمية حديثة تضيف قيمة إلى التخصص الجامعي وتجهزك لسوق العمل.</li></ul>
-<a class="btn wa" data-t="طالب" href="#">سجّل على واتساب</a></div>
-<div class="panel" id="p-pro"><h3>مجال جديد قدامك</h3>
-<ul class="bl"><li>اكتشاف مجالات بحثية جديدة ومتطورة.</li><li>تعلم مفاهيم وتقنيات تحضير المواد النانوية وتوصيفها.</li><li>تصميم التجارب العلمية وتحليل نتائجها.</li><li>دعم الأبحاث متعددة التخصصات وتحويل الأفكار إلى تطبيقات عملية.</li></ul>
-<a class="btn wa" data-t="باحث" href="#">سجّل على واتساب</a></div>
 </div></section>
 
-<section id="apps"><div class="wrap">
-<h2 class="rv">النانو حواليك في كل حتة</h2><p class="sub rv">دوس على أي مجال وشوف النانو بيعمل فيه إيه.</p>
-<div class="apps rv" id="apps-grid"></div>
+<section class="sec-a" id="program"><svg class="atom a2" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="60" cy="60" rx="52" ry="19"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(60 60 60)"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(120 60 60)"/></g><circle cx="60" cy="60" r="8" fill="currentColor"/><circle class="e1" cx="112" cy="60" r="4.5" fill="currentColor"/><circle class="e2" cx="34" cy="105" r="4.5" fill="currentColor"/><circle class="e3" cx="34" cy="15" r="4.5" fill="currentColor"/></svg><div class="wrap">
+<h2 class="rv">ماهي البرامج والمواد التي سنقدمها للمتدرب</h2>
+<p class="sub rv">خمسة أجزاء، والجزء الأول نظري وإجباري.</p>
+<div class="tabs rv" id="t-parts">
+<div class="tbs"><button class="tb on" data-i="0">الجزء الأول: النظري</button><button class="tb" data-i="1">الجزء الثاني: التحضير</button><button class="tb" data-i="2">الجزء الثالث: القياسات والتقييم</button><button class="tb" data-i="3">الجزء الرابع: التطبيقات</button><button class="tb" data-i="4">الجزء الخامس: السلامة والآفاق</button></div>
+<div class="tp show"><ul class="bl">
+<li>مقدمة تعريفية عن النانو</li>
+<li>علم النانو والمواد النانومترية</li>
+<li>أهم الخصائص الفريدة والمميزة للمواد النانومترية:</li>
+</ul>
+<ul class="chips"><li>الخصائص الفيزيائية</li><li>الخصائص الكيميائية</li><li>الخصائص البصرية</li><li>الخصائص الكهربائية</li><li>الخصائص المغناطيسية</li><li>الخصائص الميكانيكية</li></ul>
+<ul class="bl"><li>الكوانتم</li></ul>
+</div>
+<div class="tp"><ul class="bl">
+<li>الطرق المختلفة لإنتاج الجسيمات النانومترية، والهدف الأساسي من إنتاجها.</li>
+<li>شرح مبسط مع عرض أفلام مسجلة لبعض طرق التحضير.</li>
+<li>تحضير عملي لمواد نانومترية مختارة (مادتين على أقل تقدير).</li>
+</ul></div>
+<div class="tp"><ul class="bl">
+<li>أهم القياسات التي يجب أن تتحقق.</li>
+<li>أهم الأجهزة المستخدمة: XRD – TEM – SEM – FTIR.</li>
+</ul></div>
+<div class="tp"><ul class="bl">
+<li>مقدمة عن النانوتكنولوجي.</li>
+<li>أهم التطبيقات لعلوم النانوتكنولوجي، وتشمل التطبيقات في مجال:</li>
+</ul>
+<ul class="chips"><li>الزراعة</li><li>معالجة مياه الصرف الصناعي والصحي</li><li>الطاقة</li><li>الصناعات الغذائية</li><li>معالجة التربة من العناصر الثقيلة</li><li>تحلية مياه الآبار</li><li>الطب</li><li>الصناعة</li><li>الاتصالات</li><li>طب الأسنان</li><li>التصنيع الدوائي</li></ul>
+<ul class="bl"><li>والتطبيقات التي يتم شرحها حسب تخصصات المتدربين.</li></ul>
+</div>
+<div class="tp"><ul class="bl">
+<li>أهم إجراءات السلامة والأمان.</li>
+<li>الآفاق المستقبلية المتوقعة للنانوتكنولوجي.</li>
+</ul></div>
+</div>
+<div class="note rv">الجزء الأول إجباري للجميع، أما بقية الأجزاء فتكون اختيارية وحسب التخصص. ويمكن للمتدرب اختيار أي جزء من الأجزاء الباقية أو كلها حسب التخصص والرغبة.</div>
+<div class="note rv">يحق للمتدرب طلب إضافة أي مادة تدريبية أو إلغاء ما يراه غير مهم له، عدا الجزء الأول.</div>
 </div></section>
 
+<section class="alt2" id="videos"><div class="wrap">
+<h2 class="rv">ويتضمن البرنامج عرض مقاطع مصورة وأفلام عن</h2>
+<p class="sub rv">مقاطع وأفلام بتتعرض جوه البرنامج.</p>
+<div class="gcard rv"><ul class="bl">
+<li>تطبيق النانوتكنولوجي في الزراعة</li>
+<li>النانوتكنولوجي في مكافحة التصحر</li>
+<li>التطبيقات الصناعية</li>
+<li>تحلية ومعالجة المياه</li>
+<li>التطبيقات الطبية والبايولوجية</li>
+</ul></div>
+</div></section>
 
+<div class="photo-band"><div class="wrap"><h2>من المعمل إلى التطبيق</h2></div></div>
 
-<section class="sec-a"><svg class="atom a2" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="60" cy="60" rx="52" ry="19"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(60 60 60)"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(120 60 60)"/></g><circle cx="60" cy="60" r="8" fill="currentColor"/><circle class="e1" cx="112" cy="60" r="4.5" fill="currentColor"/><circle class="e2" cx="34" cy="105" r="4.5" fill="currentColor"/><circle class="e3" cx="34" cy="15" r="4.5" fill="currentColor"/></svg><div class="wrap"><h2 class="rv">ليه النانو مختلف؟</h2><p class="sub rv">لما المادة تصغر لحجم النانو، قواعد اللعبة بتتغير.</p><div class="cards3 rv"><div class="c3"><b>سطح أكبر</b><p>كل ما الجسيم يصغر، نسبة سطحه لحجمه تزيد. ده بيخلي المادة أكثر تفاعلًا وبيحسّن المحفزات.</p></div><div class="c3"><b>الكم بيتحكم</b><p>على مقياس النانو، تأثيرات ميكانيكا الكم تبدأ تسيطر على سلوك المادة.</p></div><div class="c3"><b>قوى مختلفة</b><p>الجاذبية بتبقى ضعيفة جدًا بين الجسيمات الصغيرة، والقوى الكهرومغناطيسية هي اللي بتسيطر.</p></div></div><div class="slider rv"><p><b>جرّب بنفسك: صغّر الجسيم</b></p><input type="range" id="rr" min="1" max="100" value="100" step="1" aria-label="radius"><p>نصف القطر: <b id="rv">100</b> نانومتر<br>نسبة السطح إلى الحجم (3 ÷ نصف القطر): <b id="sv">0.03</b><br><span class="big2">×<b id="sx">1</b></span> أكبر من جسيم نصف قطره 100 نانومتر</p></div><div class="note rv">مثال من الذهب: جسيم نصف قطره 12.5 نانومتر فيه حوالي 10% من الذرات على السطح، ولما يبقى 5 نانومتر يوصل لحوالي 25%.</div></div></section><section class="alt2"><div class="wrap"><h2 class="rv">الخواص بتتغير مع الحجم</h2><p class="sub rv">دوس على نوع الخاصية وشوف إيه اللي بيتغير.</p><div class="tabs rv" id="t-props"><div class="tbs"><button class="tb on" data-i="0">بصرية</button><button class="tb" data-i="1">حرارية</button><button class="tb" data-i="2">ميكانيكية</button><button class="tb" data-i="3">كيميائية</button><button class="tb" data-i="4">كهربائية</button><button class="tb" data-i="5">مغناطيسية</button></div><div class="tp show"><p>الذهب العادي لونه أصفر، لكن جسيمات الذهب النانوية (10 إلى 100 نانومتر) في سائل بتظهر بلون أحمر لامع. السبب إن حركة الإلكترونات بتبقى محدودة فبتتفاعل مع الضوء بشكل مختلف. وكمان أكسيد الزنك وثاني أكسيد التيتانيوم بحجم النانو بيحجبوا الأشعة فوق البنفسجية، فبيتستخدموا في واقيات الشمس ومستحضرات التجميل. أكسيد الزنك بالحجم الكبير بيشتت الضوء المرئي فيظهر أبيض، لكن بحجم النانو بيبقى أصغر بكتير من الطول الموجي للضوء المرئي فمبيشتتوش وبيبان شفاف.</p></div><div class="tp"><p>درجة الانصهار بتقل بشكل ملحوظ لما حجم الجسيم يقل عن 5 نانومتر، لأن ذرات السطح محتاجة طاقة أقل عشان تتحرك. وأنابيب الكربون النانوية موصلة للحرارة أفضل من الألماس بحوالي الضعف.</p></div><div class="tp"><p>غالبًا الخواص الميكانيكية بتتحسن: معامل يونج وقوة الشد أعلى (لحد 4 أضعاف)، والتشوه اللدن أقل، لكن المادة ممكن تبقى أكثر هشاشة. والتراكيب الأصغر فيها عيوب سطحية أقل.</p></div><div class="tp"><p>نسبة السطح إلى الحجم العالية بتخلي التفاعلات الكيميائية أسرع بكتير.</p></div><div class="tp"><p>التركيب الإلكتروني للمواد النانوية مختلف عن المادة الكبيرة، وكثافة مستويات الطاقة بتتغير، والحصر الكمي (Quantum confinement) بيعدّل الخواص الكهربائية.</p></div><div class="tp"><p>العزم المغناطيسي للجسيمات النانوية أقل بكتير من نفس المادة بالحجم الكبير. والعناقيد الصغيرة اللي فيها مجال مغناطيسي واحد بتتبع المجال المطبَّق بسهولة (superparamagnetism).</p></div></div></div></section><div class="photo-band"><div class="wrap"><h2>من المعمل إلى التطبيق</h2></div></div>
-<section><div class="wrap"><h2 class="rv">أنواع المواد النانوية</h2><p class="sub rv">المادة النانوية مش لازم تكون صغيرة جدًا: ممكن تكون سطح كبير أو سلك طويل سُمكه بالنانومتر.</p><div class="cards3 rv"><div class="c3"><b>طبقات</b><p>أغشية رقيقة وطلاءات سطحية سُمكها بالنانومتر (بُعد واحد بمقياس النانو).</p></div><div class="c3"><b>أسلاك وأنابيب</b><p>الأسلاك النانوية والأنابيب النانوية (بُعدان بمقياس النانو).</p></div><div class="c3"><b>جسيمات</b><p>جسيمات نانوية، وغرويات، ونقاط كمية، وهي جسيمات صغيرة من أشباه الموصلات (ثلاثة أبعاد بمقياس النانو).</p></div></div></div></section><section class="alt2"><div class="wrap"><h2 class="rv">إزاي بنصنّع المواد النانوية؟</h2><div class="cards3 rv"><div class="c3"><b>طرق فيزيائية</b><p>الطحن الميكانيكي عالي الطاقة: كرات بتدور جوه أسطوانة وبتكسّر المادة لبلورات نانوية. وكمان البلازما والليزر النبضي.</p></div><div class="c3"><b>طرق كيميائية</b><p>زي تقنية سول-جل (Sol-gel) والترسيب الكيميائي من البخار (CVD).</p></div><div class="c3"><b>التخليق الأخضر</b><p>تحضير الجسيمات النانوية بطرق أقرب للبيئة (Green synthesis)، ومنها التحضير الأخضر لأكسيد الزنك النانوي (ZnO).</p></div></div><h2 class="rv">إزاي نشوف ونقيس النانو؟</h2><div class="cards3 rv"><div class="c3"><b dir="ltr">XRD</b><p>حيود الأشعة السينية: بيعتمد على قانون براج (Bragg) لمعرفة التركيب البلوري للعينة.</p></div><div class="c3"><b dir="ltr">SEM / TEM</b><p>مجاهر إلكترونية لفحص شكل وحجم المواد النانوية.</p></div><div class="c3"><b dir="ltr">STM</b><p>المجهر النفقي الماسح: بيمسح السطح عن طريق قياس التغير في التيار النفقي بين السن والسطح. اخترع سنة 1981.</p></div><div class="c3"><b dir="ltr">FTIR</b><p>من أجهزة التحليل اللي بيتناولها الكورس.</p></div></div></div></section><section class="dark2"><svg class="atom a1" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="60" cy="60" rx="52" ry="19"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(60 60 60)"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(120 60 60)"/></g><circle cx="60" cy="60" r="8" fill="currentColor"/><circle class="e1" cx="112" cy="60" r="4.5" fill="currentColor"/><circle class="e2" cx="34" cy="105" r="4.5" fill="currentColor"/><circle class="e3" cx="34" cy="15" r="4.5" fill="currentColor"/></svg><div class="wrap"><h2 class="rv">النانو في الحياة: تفاصيل أكتر</h2><p class="sub rv">اختار مجال وشوف أمثلة من التطبيقات.</p><div class="tabs rv" id="t-apps"><div class="tbs"><button class="tb on" data-i="0">الطب</button><button class="tb" data-i="1">المنسوجات</button><button class="tb" data-i="2">البيئة والمياه</button><button class="tb" data-i="3">الزراعة</button><button class="tb" data-i="4">الطاقة والصناعة</button></div><div class="tp show"><ul class="bl"><li>توصيل الدواء لمكان محدد: أدوية ذكية تستهدف مستضدات معينة، وجسيمات مغناطيسية تحمل الدواء لمكان الورم بمجال مغناطيسي.</li><li>الكشف المبكر: أنابيب الكربون النانوية وجسيمات الذهب وأسلاك السيليكون النانوية للكشف عن السرطان والفيروسات والجينات.</li><li>الكشف الجيني بأسلاك السيليكون ممكن يتم بدون PCR، فوقت الكشف بيقل.</li><li>التصوير: النقاط الكمية بتتحط كعلامات على الجزيئات عشان نتتبعها.</li><li>الأجهزة الأصغر من 50 نانومتر تدخل معظم الخلايا، والأصغر من 20 نانومتر تعدّي من الأوعية الدموية.</li></ul></div><div class="tp"><ul class="bl"><li>أقمشة ذاتية التنظيف: بتمنع الماء والأوساخ إنها تفضل على السطح.</li><li>ألياف طاردة للماء.</li><li>خصائص مضادة للبكتيريا من خلال طلاء بالفضة النانوية.</li><li>أقمشة مقاومة للتجعيد ومقاومة للاشتعال (الألياف بتتشبع بأكسيد الزنك اللي بيقلل القابلية للاشتعال).</li></ul></div><div class="tp"><ul class="bl"><li>حساسات نانوية لمراقبة تلوث الهواء بشكل مستمر.</li><li>حساسات النقاط الكمية للكشف عن أيونات المعادن الثقيلة.</li><li>معالجة مياه الصرف: فلاتر نانوية، وأنابيب وألياف نانوية، وأغشية سيراميك بطبقة زيوليت.</li><li>مواد مضادة للميكروبات وإزالة سمّية الملوثات.</li></ul></div><div class="tp"><ul class="bl"><li>الأسمدة النانوية: حوالي 35 إلى 40% من إنتاجية المحاصيل بتعتمد على الأسمدة.</li><li>أنواعها تشمل: الزيوليت النانوي المسامي، وسماد الزنك النانوي، ومبيدات الأعشاب والآفات النانوية، وأنابيب الكربون، والبورون النانوي.</li></ul></div><div class="tp"><ul class="bl"><li>خلايا شمسية: الأغشية الرقيقة والخلايا الحساسة للصبغة والنقاط الكمية.</li><li>خلايا وقود الأكسيد الصلب وخلايا الوقود الحيوية.</li><li>الصناعة الكيميائية: مواد حشو وطلاءات وسوائل مغناطيسية.</li><li>السيارات: تصميمات أخف وطلاء ومحفزات وحساسات.</li><li>الإلكترونيات: ذاكرة بيانات وشاشات وليزر وألياف زجاجية.</li></ul></div></div><div class="note rv" style="color:#13233a">الاستخدام الآمن مهم: الكورس بيتناول إجراءات السلامة، والمخاطر المحتملة للمواد النانوية موضوع بيتدرس.</div></div></section>
+<section class="dark2" id="benefits"><svg class="atom a1" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="60" cy="60" rx="52" ry="19"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(60 60 60)"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(120 60 60)"/></g><circle cx="60" cy="60" r="8" fill="currentColor"/><circle class="e1" cx="112" cy="60" r="4.5" fill="currentColor"/><circle class="e2" cx="34" cy="105" r="4.5" fill="currentColor"/><circle class="e3" cx="34" cy="15" r="4.5" fill="currentColor"/></svg><div class="wrap">
+<h2 class="rv">ماذا يستفيد المتدرب</h2>
+<p class="sub rv">ثمانية مكاسب في نهاية البرنامج.</p>
+<div class="gcard rv"><ul class="bl num">
+<li>في نهاية الدورة يحصل المتدرب على المحاضرات بصيغة البوربوينت.</li>
+<li>شهادة صادرة عن المركز العربي للنانوتكنولوجي تفيد باجتيازه مدة التدريب.</li>
+<li>خلفية علمية عن أساسيات النانو وأهم مميزات المواد النانومترية، وسبب الاختلاف بينها وبين المواد في وضعها الطبيعي.</li>
+<li>يتعلم المتدرب كيف يقرأ نتائج التحليل والقياس، وما هي أهم الأجهزة المستخدمة.</li>
+<li>يكون قادرًا على تحضير أهم المواد النانومترية، كل حسب اختصاصه، فيكون معدًا إعدادًا عمليًا وعلميًا لسوق العمل.</li>
+<li>يتعلم أهم تطبيقات النانو حسب تخصصه.</li>
+<li>يكون مؤهلًا للدخول في مجال البحث العلمي في تطبيقات النانوتكنولوجي.</li>
+<li>يتعلم إجراءات الأمان والسلامة وكيفية التعامل مع المواد النانومترية.</li>
+</ul></div>
+</div></section>
+
 <section class="dark"><div class="wrap">
-<h2 class="rv">ليه تبدأ النانو دلوقتي؟</h2>
-<p class="rv" style="color:#d5def0">لأن المستقبل أصبح يعتمد على العلوم المتقدمة، ولأن التخصصات العلمية لم تعد منفصلة عن بعضها، بل أصبحت تتكامل لإنتاج ابتكارات وحلول جديدة لمشكلات العالم. لا تنتظر حتى تصبح تكنولوجيا النانو جزءًا أساسيًا من تخصصك لتبدأ في تعلمها، بل ابدأ اليوم لتكون أكثر استعدادًا لعلوم وتحديات الغد.</p>
-<div class="counts rv"><div><b data-n="100">0</b><span>نانومتر: أقصى حجم تقريبي للمواد النانوية</span></div><div><b data-n="7">0</b><span>محاور في البرنامج</span></div><div><b data-n="10">0</b><span>مجالات عمل يخدمها الكورس</span></div></div>
+<h2 class="rv">البرنامج في أرقام</h2>
+<p class="sub rv">أرقام محسوبة من محتوى البرنامج نفسه.</p>
+<div class="counts rv"><div><b data-n="5">0</b><span>أجزاء في البرنامج</span></div><div><b data-n="8">0</b><span>مكاسب للمتدرب</span></div><div><b data-n="11">0</b><span>مجال تطبيق</span></div></div>
 </div></section>
 
-<section id="course"><div class="wrap">
-<h2 class="rv">كورس النانوتكنولوجي وتطبيقاته<br><span dir="ltr" style="font-size:17px;color:#4a5b70">Nanotechnology and Its Applications</span></h2>
-<h3>الفئات المستهدفة</h3>
-<ul class="chips"><li>طلاب البكالوريوس والدراسات العليا</li><li>خريجو الكليات العلمية</li><li>أساتذة الجامعات والباحثون</li><li>المهتمون بعلم النانو</li></ul>
-<ul class="chips"><li>الهندسة</li><li>العلوم</li><li>الطب</li><li>الصيدلة</li><li>الزراعة</li><li>البيئة</li><li>طب الأسنان</li><li>الصناعة</li><li>الطاقة</li><li>المياه</li></ul>
-<h3 style="margin-top:16px">محاور البرنامج</h3>
-<ul class="bl"><li>مقدمة شاملة في علم النانو والمواد النانومترية</li><li>الخصائص الفيزيائية والكيميائية والبصرية والكهربائية والميكانيكية</li><li>طرق تحضير الجسيمات النانومترية (شرح + فيديوهات + تطبيق عملي)</li><li>أهم أجهزة القياس والتحليل (<span dir="ltr">XRD – SEM – TEM – FTIR</span>)</li><li>تطبيقات النانو في الطب والصيدلة، الزراعة ومعالجة التربة، تحلية ومعالجة المياه، الطاقة والصناعة والاتصالات، الصناعات الغذائية</li><li>إجراءات السلامة والأمان</li><li>آفاق النانوتكنولوجي المستقبلية</li></ul>
-<div class="note">الجزء الأول إجباري، وباقي الأجزاء اختيارية حسب التخصص والرغبة.</div>
-<h3>مميزات الكورس</h3>
-<ul class="bl"><li>شهادة من Arab Center for Nanotechnology</li><li>الحصول على المحاضرات كاملة (PowerPoint)</li><li>تأهيل عملي وعلمي لسوق العمل</li><li>أساس قوي للبحث العلمي في مجال النانو</li><li>تدريب عملي على تحضير مواد نانومترية مختارة</li></ul>
-<div class="info"><div class="card"><b>نظام التدريب</b>حضوري</div><div class="card"><b>مدة الكورس</b>تُحدد لاحقًا</div><div class="card"><b>السعر</b>تواصل معنا</div><div class="card"><b>المحاضر</b>Prof. Abdulsalam Almuhamady</div></div>
+<section id="register"><div class="wrap">
+<h2 class="rv">التسجيل والاستفسار</h2>
+<p class="sub rv">التواصل مباشرة على الرقم أو البريد أو الواتساب.</p>
+<div class="info rv">
+<div class="card"><b>التسجيل على رقم</b><span dir="ltr">01032883236</span></div>
+<div class="card"><b>البريد الإلكتروني</b><a href="mailto:arabnanocenter@gmail.com" dir="ltr">arabnanocenter@gmail.com</a></div>
+<div class="card"><b>الجزء الأول</b>إجباري للجميع</div>
+<div class="card"><b>واتساب</b>على نفس رقم التسجيل</div>
+</div>
 </div></section>
 
 <section class="cta"><svg class="atom a2" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="60" cy="60" rx="52" ry="19"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(60 60 60)"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(120 60 60)"/></g><circle cx="60" cy="60" r="8" fill="currentColor"/><circle class="e1" cx="112" cy="60" r="4.5" fill="currentColor"/><circle class="e2" cx="34" cy="105" r="4.5" fill="currentColor"/><circle class="e3" cx="34" cy="15" r="4.5" fill="currentColor"/></svg><div class="wrap">
-<h2>ابدأ رحلتك في عالم النانو</h2>
-<p>استثمر في معرفتك، ووسّع آفاقك العلمية. من طالب الثانوية إلى الباحث الجامعي، ومن محب العلوم إلى الطبيب والمهندس والصيدلي؛ عالم النانو يفتح أمامك أبوابًا جديدة للتعلم والبحث والابتكار.</p>
+<h2>سجّل في البرنامج</h2>
+<p>الجزء الأول إجباري للجميع، وباقي الأجزاء تختارها حسب تخصصك ورغبتك.</p>
 <a class="btn pulse wa" data-t="" href="#">للتسجيل: <span dir="ltr">01032883236</span></a></div></section>
 <footer><a href="kids.html" style="color:#ffc83d">صفحة الأطفال وأولياء الأمور</a><br>© المركز العربي للنانو تكنولوجي — Arab Center for Nanotechnology</footer>
 <a class="float wa" data-t="" href="#">احجز عبر واتساب</a>
@@ -199,20 +264,10 @@ btns.forEach(function(b){b.addEventListener('click',function(){
  document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('show')});
  var p=document.getElementById('p-'+b.dataset.p);p.classList.add('show');
  p.scrollIntoView({behavior:'smooth',block:'nearest'});});});
-// apps
-var apps=[["الطب والصيدلة","M12 4v16M4 12h16","تساهم في تطوير أنظمة توصيل الأدوية، وتحسين وسائل التشخيص، وتطوير المواد الطبية والتقنيات العلاجية الحديثة."],
-["الهندسة والتكنولوجيا","M4 8h16v8H4zM8 4v4M12 4v4M16 4v4M8 16v4M12 16v4M16 16v4","تدخل في تطوير المعالجات الإلكترونية، والمواد الذكية، والروبوتات، وأجهزة الاستشعار والتقنيات المتقدمة."],
-["الزراعة والغذاء","M12 21V10M12 10q-6 0-7-6 6 0 7 6zM12 13q6 0 7-6-6 0-7 6z","تفتح آفاقًا لتطوير الأسمدة النانوية، وتحسين كفاءة استخدام المياه، وتطوير حلول حديثة لحفظ الأغذية وتحسين جودتها."],
-["الطاقة والبيئة","M13 3L5 14h6l-1 7 8-11h-6z","تساهم في تطوير الخلايا الشمسية والبطاريات، وتحسين تقنيات تخزين الطاقة وتنقية المياه ومكافحة التلوث."],
-["الصناعة والمواد","M3 20h18M5 20V9l5 3V9l5 3V6h4v14","تساعد في ابتكار مواد أخف وزنًا وأكثر قوة ومتانة، وتطوير منتجات صناعية ذات خصائص مميزة."],
-["مستحضرات التجميل","M12 3q5 6 5 10a5 5 0 0 1-10 0q0-4 5-10z","تدخل في تطوير بعض منتجات العناية بالبشرة والشعر وواقيات الشمس وتحسين أنظمة توصيل المكونات الفعالة."]];
-var g=document.getElementById('apps-grid');
-apps.forEach(function(a){var d=document.createElement('button');d.className='app';
- d.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="#0e8f8a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+a[1]+'"/></svg><b>'+a[0]+'</b><p>'+a[2]+'</p>';
- d.onclick=function(){var o=d.classList.contains('open');g.querySelectorAll('.app').forEach(function(x){x.classList.remove('open')});if(!o)d.classList.add('open');};g.appendChild(d);});
+
 document.addEventListener('DOMContentLoaded',function(){});
 // tabs
-document.querySelectorAll('.tabs').forEach(function(t){var bs=t.querySelectorAll('.tb'),ps=t.querySelectorAll('.tp');bs.forEach(function(b,i){b.onclick=function(){bs.forEach(function(x){x.classList.remove('on')});ps.forEach(function(x){x.classList.remove('show')});b.classList.add('on');ps[i].classList.add('show');};});});
+document.querySelectorAll('.tabs').forEach(function(t){var bs=t.querySelectorAll('.tb'),ps=t.querySelectorAll('.tp');bs.forEach(function(b,i){b.onclick=function(){bs.forEach(function(x){x.classList.remove('on')});ps.forEach(function(x){x.classList.remove('show')});b.classList.add('on');ps[i].classList.add('show');try{b.scrollIntoView({block:'nearest',inline:'center'})}catch(e){}};});});
 // slider
 (function(){var r=document.getElementById('rr');if(!r)return;function u(){var v=+r.value;document.getElementById('rv').textContent=v;document.getElementById('sv').textContent=(3/v).toFixed(2);var x=100/v;document.getElementById('sx').textContent=(x%1?x.toFixed(1):x);}r.oninput=u;u();})();
 // reveal + counters

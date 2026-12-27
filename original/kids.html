@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ركن الصغار | المركز العربي للنانو تكنولوجي</title>
+<meta name="description" content="ادخل عالم النانو: كورسات لطلاب الجامعات والباحثين وطلاب الثانوية والأطفال. المركز العربي للنانو تكنولوجي.">
+<style>
+:root{--bg:#060d24;--navy:#0b1f3f;--cyan:#27e0d6;--violet:#8b5cf6;--gold:#ffc83d;--pink:#ff6ba6;--wa:#1faa59;--ink:#13233a}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;color:var(--ink);line-height:1.85;font-size:17px;background:#fff;overflow-x:hidden}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px}
+a{color:inherit}
+/* top bar */
+.bar{position:fixed;top:0;right:0;left:0;height:56px;z-index:50;background:rgba(6,13,36,.82);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:space-between;padding:0 12px;color:#fff}
+.bar b{font-size:15px;line-height:1.2}
+.kidbtn{white-space:nowrap}.bar b{font-size:13px}.langb{font-family:inherit;background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7);border-radius:20px;padding:4px 12px;font-weight:700;cursor:pointer;margin-inline:8px;font-size:14px}.kidbtn{display:flex;align-items:center;gap:6px;background:linear-gradient(135deg,var(--gold),var(--pink));color:#2b1a00;font-weight:800;text-decoration:none;border-radius:30px;padding:6px 14px 6px 10px;font-size:15px;animation:bob 2.2s ease-in-out infinite}
+.kidbtn svg{width:26px;height:26px}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;background:radial-gradient(circle at 30% 20%,#17306a,var(--bg) 70%);color:#fff;display:flex;align-items:center;text-align:center;overflow:hidden;padding-top:56px}
+#cv{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;padding-top:20px;padding-bottom:40px}
+.org{font-size:14px;letter-spacing:.4px;color:var(--cyan)}
+h1{font-size:34px;line-height:1.45;margin:10px 0 12px;font-weight:800}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--cyan),var(--violet),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:600px;margin:0 auto 22px;opacity:.95;font-size:18px}
+.btn{display:inline-block;background:var(--wa);color:#fff;text-decoration:none;font-weight:800;padding:14px 28px;border-radius:50px;font-size:18px;border:0;cursor:pointer;font-family:inherit;box-shadow:0 6px 20px rgba(31,170,89,.45)}
+.btn.pulse{animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(31,170,89,.6)}70%{box-shadow:0 0 0 16px rgba(31,170,89,0)}100%{box-shadow:0 0 0 0 rgba(31,170,89,0)}}
+.btn.ghost{background:transparent;border:2px solid var(--cyan);color:var(--cyan);box-shadow:none;margin-top:12px;padding:10px 24px;font-size:16px}
+.scroll{position:absolute;bottom:14px;right:0;left:0;text-align:center;color:var(--cyan);font-size:13px;animation:bob 2s infinite}
+/* sections */
+section{padding:44px 0}
+h2{font-size:26px;line-height:1.5;margin:0 0 10px;color:var(--navy)}
+.sub{margin:0 0 20px;color:#4a5b70}
+.dark{background:var(--bg);color:#fff}.dark h2{color:#fff}.dark .sub{color:#aebbd6}
+/* chooser */
+.pick{display:grid;grid-template-columns:1fr;gap:12px;margin-bottom:16px}
+.pbtn{font-family:inherit;border:2px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#fff;border-radius:18px;padding:14px 16px;text-align:start;cursor:pointer;display:flex;gap:14px;align-items:center;transition:.25s}
+.pbtn svg{width:46px;height:46px;flex:none}
+.pbtn b{display:block;font-size:19px}.pbtn small{color:#aebbd6;font-size:14px}
+.pbtn.on,.pbtn:hover{border-color:var(--cyan);background:rgba(39,224,214,.14);transform:translateY(-2px)}
+.panel{display:none;background:#fff;color:var(--ink);border-radius:20px;padding:20px;animation:pop .45s}
+.panel.show{display:block}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.panel h3{margin:0 0 8px;font-size:21px;color:var(--navy)}
+.bl{list-style:none;margin:0 0 14px;padding:0}.bl li{padding:3px 0;font-size:16px}.bl li:before{content:"★ ";color:var(--gold)}
+/* apps */
+.apps{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.app{background:#f1f6fb;border-radius:16px;padding:14px;cursor:pointer;border:2px solid transparent;transition:.25s;font-family:inherit;text-align:start;color:var(--ink)}
+.app svg{width:38px;height:38px;display:block;margin-bottom:4px}
+.app b{display:block;font-size:16px}
+.app p{display:none;margin:6px 0 0;font-size:14px;line-height:1.7}
+.app.open{grid-column:1/-1;border-color:var(--cyan);background:#e8fbfa}.app.open p{display:block}
+/* kids */
+.kids{background:linear-gradient(170deg,#fff3c4,#ffd9ec 55%,#d9f3ff);position:relative;overflow:hidden}
+.kids h2{color:#5b2a86}
+.zoom{background:#fff;border-radius:22px;padding:16px;box-shadow:0 8px 24px rgba(91,42,134,.15);text-align:center}
+.stage{height:150px;display:flex;align-items:center;justify-content:center}
+.dot{border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,var(--violet));transition:all .6s cubic-bezier(.3,1.5,.5,1);box-shadow:0 0 24px var(--violet)}
+.steps{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:8px 0}
+.step{font-family:inherit;border:0;background:#efe6ff;color:#4b2a86;border-radius:20px;padding:6px 14px;font-weight:700;cursor:pointer;font-size:15px}
+.step.on{background:#5b2a86;color:#fff}
+.zinfo{min-height:62px;font-size:17px}
+.flips{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}
+.flip{perspective:700px;height:150px;cursor:pointer}
+.fi{position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}
+.flip.f .fi{transform:rotateY(180deg)}
+.fa,.fb{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;padding:12px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700}
+.fa{background:linear-gradient(135deg,var(--violet),var(--pink));color:#fff;font-size:18px}
+.fb{background:#fff;color:var(--ink);transform:rotateY(180deg);font-size:14px;line-height:1.6;border:2px solid var(--violet)}
+.float1,.float2{position:absolute;border-radius:50%;opacity:.5;animation:fl 7s ease-in-out infinite}
+.float1{width:90px;height:90px;background:var(--gold);top:20px;left:-30px}
+.float2{width:60px;height:60px;background:var(--cyan);bottom:40px;right:-20px;animation-delay:2s}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-22px)}}
+.kids .wrap{position:relative}
+/* course */
+.chips{list-style:none;margin:0 0 6px;padding:0}.chips li{display:inline-block;background:#eef3fa;border-radius:20px;padding:3px 14px;margin:4px 0 4px 6px;font-size:15px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+.card{background:#f1f6fb;border-radius:14px;padding:12px 14px}.card b{display:block;color:#0e8f8a;font-size:14px}
+.note{background:#fff8e1;border-radius:10px;padding:10px 14px;font-size:16px;margin:12px 0}
+.counts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;margin-top:18px}
+.counts b{display:block;font-size:30px;color:var(--cyan)}.counts span{font-size:13px;color:#aebbd6}
+.cta{background:linear-gradient(135deg,var(--navy),#17306a);color:#fff;text-align:center}.cta h2{color:#fff}
+footer{background:#040918;color:#8fa3bf;text-align:center;padding:18px;font-size:14px}
+.float{position:fixed;bottom:14px;left:14px;background:var(--wa);color:#fff;text-decoration:none;padding:12px 18px;border-radius:50px;font-weight:800;font-size:16px;box-shadow:0 4px 14px rgba(0,0,0,.35);z-index:50}
+body{padding-bottom:0}.noanim .hero{min-height:760px}.noanim *{animation:none!important}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.rv.in,.noanim .rv{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media(min-width:700px){h1{font-size:48px}.pick{grid-template-columns:repeat(3,1fr)}.apps{grid-template-columns:repeat(3,1fr)}.flips{grid-template-columns:repeat(4,1fr)}}
+</style>
+<script src="i18n.js"></script>
+</head>
+<body>
+<div class="bar"><b>ركن الصغار<br><span style="font-weight:400;font-size:12px;opacity:.8">المركز العربي للنانو تكنولوجي</span></b>
+<button id="lang" class="langb">EN</button><a class="kidbtn" href="index.html" style="animation:none">الموقع الرئيسي</a></div>
+<section class="kids" id="kids" style="padding-top:80px;min-height:100vh"><div class="float1"></div><div class="float2"></div><div class="wrap">
+<h2 class="rv">ركن الصغار: رحلة داخل عالم النانو</h2>
+<p class="sub rv" style="color:#6b3f95">النانومتر هو جزء من مليار من المتر. تعالى نصغّر ونشوف بنفسنا!</p>
+<div class="zoom rv"><div class="stage"><div class="dot" id="dot"></div></div>
+<div class="steps" id="steps"></div><div class="zinfo" id="zinfo"></div></div>
+<h3 style="margin:22px 0 4px;color:#5b2a86">هل تعلم؟ (دوس على الكارت)</h3>
+<div class="flips rv" id="flips"></div>
+<div style="text-align:center"><a class="btn wa" data-t="طفل" href="#">اسأل عن برنامج الأطفال على واتساب</a>
+<div class="note" style="margin-top:14px">مواعيد وأسعار برنامج الأطفال والثانوية: تُحدد لاحقًا.</div></div>
+</div></section>
+<footer>© المركز العربي للنانو تكنولوجي — Arab Center for Nanotechnology</footer>
+<a class="float wa" data-t="طفل" href="#">اسأل عبر واتساب</a>
+<script>
+(function(){
+var NUM='201032883236';
+document.querySelectorAll('.wa').forEach(function(a){a.href=NANO.wa(a.dataset.t);});
+var q=location.search.indexOf('shot')>-1;
+if(q){document.documentElement.classList.add('noanim');document.body.classList.add('noanim');}
+else if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});}
+else{document.body.classList.add('noanim')}
+// kids zoom (approximate sizes)
+var z=[["كورة","حوالي 22 سم. دي بتتشاف بسهولة!",150],["شعرة","سُمك شعرة الإنسان حوالي 80,000 نانومتر تقريبًا.",90],["خلية دم حمراء","حوالي 7,000 نانومتر تقريبًا. محتاج ميكروسكوب.",56],["فيروس","حوالي 100 نانومتر تقريبًا. وصلنا لحجم النانو!",30],["DNA","عرضه حوالي 2 نانومتر تقريبًا. صغير جدًا!",14],["جزيء ماء","حوالي 0.3 نانومتر تقريبًا. أصغر من كده بكتير!",10],["ذرة","حوالي 0.1 نانومتر تقريبًا. ده عالم الذرات!",6]];
+var st=document.getElementById('steps'),dot=document.getElementById('dot'),zi=document.getElementById('zinfo');
+function sel(i){dot.style.width=dot.style.height=z[i][2]+'px';zi.innerHTML='<b>'+z[i][0]+'</b><br>'+z[i][1];NANO.apply(zi);
+ st.querySelectorAll('.step').forEach(function(s,j){s.classList.toggle('on',j===i)});}
+z.forEach(function(q,i){var b=document.createElement('button');b.className='step';b.textContent=q[0];b.onclick=function(){sel(i)};st.appendChild(b);});sel(0);
+// flip cards
+var f=[["النانو يعني إيه؟","النانومتر = جزء من مليار من المتر."],["شرايح الموبايل","التكنولوجيا النانوية بتدخل في تطوير المعالجات الإلكترونية."],["واقي الشمس","بعض واقيات الشمس بتستخدم أكسيد الزنك النانوي، وبتبقى شفافة بدل الأبيض."],["ذهب أحمر!","الذهب العادي أصفر، لكن جسيمات الذهب النانوية في سائل بتظهر بلون أحمر لامع."],["ملابس بتنضف نفسها","بعض الأقمشة بتقنية النانو بتمنع الماء والأوساخ إنها تفضل على سطحها."],["مواد جديدة","المواد بتكتسب خصائص جديدة ومختلفة لما تبقى بحجم النانو (من 1 إلى 100 نانومتر)."]];
+var fl=document.getElementById('flips');
+f.forEach(function(q){var d=document.createElement('div');d.className='flip';d.innerHTML='<div class="fi"><div class="fa">'+q[0]+'</div><div class="fb">'+q[1]+'</div></div>';d.onclick=function(){d.classList.toggle('f')};fl.appendChild(d);});
+})();
+</script>
+</body></html>
