@@ -175,7 +175,8 @@ html[dir="ltr"] .coop-form select{background-position:right 14px center;padding-
 <h1>النانوتكنولوجي <em>وتحديات العصر</em></h1>
 <p class="lead">برنامج تدريبي في علم النانو وتطبيقاته: الجزء النظري، وتحضير عملي لمواد نانومترية، والقياسات والتقييم، والتطبيقات، والسلامة والآفاق المستقبلية.</p>
 <a class="btn pulse" href="#audience">المستهدفون من البرنامج</a><br>
-<a class="btn ghost" href="#program">البرامج والمواد</a>
+<a class="btn ghost" href="#program">البرامج والمواد</a><br>
+<a class="btn ghost" href="#coop">التعاون والشراكات</a>
 </div><div class="scroll">▼</div></header>
 
 <section class="dark" id="audience"><svg class="atom a1" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="60" cy="60" rx="52" ry="19"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(60 60 60)"/><ellipse cx="60" cy="60" rx="52" ry="19" transform="rotate(120 60 60)"/></g><circle cx="60" cy="60" r="8" fill="currentColor"/><circle class="e1" cx="112" cy="60" r="4.5" fill="currentColor"/><circle class="e2" cx="34" cy="105" r="4.5" fill="currentColor"/><circle class="e3" cx="34" cy="15" r="4.5" fill="currentColor"/></svg><div class="wrap">
@@ -273,7 +274,7 @@ html[dir="ltr"] .coop-form select{background-position:right 14px center;padding-
 </div>
 <h3 class="rv" style="margin-top:28px">نموذج طلب التعاون</h3>
 <p class="sub rv">املا البيانات، والطلب هيوصلنا على إيميل المركز.</p>
-<form class="coop-form rv" id="coop-form" action="https://formsubmit.co/arabnanocenter@gmail.com" method="POST" novalidate>
+<form class="coop-form" id="coop-form" action="https://formsubmit.co/arabnanocenter@gmail.com" method="POST" novalidate>
 <input type="hidden" name="_subject" value="طلب تعاون وشراكة — {نوع المؤسسة} — {اسم المؤسسة}">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_captcha" value="false">
@@ -319,7 +320,7 @@ html[dir="ltr"] .coop-form select{background-position:right 14px center;padding-
 <h2>سجّل في البرنامج</h2>
 <p>الجزء الأول إجباري للجميع، وباقي الأجزاء تختارها حسب تخصصك ورغبتك.</p>
 <a class="btn pulse wa" data-t="" href="#">للتسجيل: <span dir="ltr">01032883236</span></a></div></section>
-<footer><a href="kids.html" style="color:#ffc83d">صفحة الأطفال وأولياء الأمور</a><br>© المركز العربي للنانو تكنولوجي — Arab Center for Nanotechnology</footer>
+<footer><a href="#coop" style="color:#ffc83d">التعاون والشراكات</a><br><a href="kids.html" style="color:#ffc83d">صفحة الأطفال وأولياء الأمور</a><br>© المركز العربي للنانو تكنولوجي — Arab Center for Nanotechnology</footer>
 <a class="float wa" data-t="" href="#">احجز عبر واتساب</a>
 
 <script>
@@ -343,8 +344,9 @@ document.querySelectorAll('.tabs').forEach(function(t){var bs=t.querySelectorAll
 // reveal + counters
 var q=location.search.indexOf('shot')>-1;
 if(q){document.documentElement.classList.add('noanim');document.body.classList.add('noanim');document.querySelectorAll('[data-n]').forEach(function(c){c.textContent=c.dataset.n});}
-else if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(e.target)}})},{threshold:.15});
- document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});}
+else if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(e.target)}})},{threshold:[0,.15]});
+ document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+ if(location.hash){var _h=(location.hash==='#sent')?'#coop':location.hash;try{var _t=document.querySelector(_h);if(_t){if(_t.classList.contains('rv'))_t.classList.add('in');_t.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')})}}catch(e){}}}
 else{document.body.classList.add('noanim')}
 function count(c){var n=+c.dataset.n,i=0,t=setInterval(function(){i+=Math.ceil(n/30);if(i>=n){i=n;clearInterval(t)}c.textContent=i},40)}
 // hero canvas: floating nano spheres
