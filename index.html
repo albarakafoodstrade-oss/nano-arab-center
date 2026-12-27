@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>النانوتكنولوجي وتحديات العصر | المركز العربي للنانو تكنولوجي</title>
-<meta name="description" content="برنامج تدريبي في النانوتكنولوجي وتطبيقاته: المستهدفون، والأجزاء الخمسة، وماذا يستفيد المتدرب. المركز العربي للنانو تكنولوجي.">
+<meta name="description" content="برنامج تدريبي في النانوتكنولوجي وتطبيقاته: المستهدفون، والأجزاء الخمسة، وماذا يستفيد المتدرب، والتعاون مع المدارس والجامعات والشركات. المركز العربي للنانو تكنولوجي.">
 <style>
 :root{--bg:#060d24;--navy:#0b1f3f;--cyan:#27e0d6;--violet:#8b5cf6;--gold:#ffc83d;--pink:#ff6ba6;--wa:#1faa59;--ink:#13233a}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -134,11 +134,34 @@ section#course{background:linear-gradient(160deg,#ffffff,#eef6fb 70%,#e9e4fb)}
 .card a{overflow-wrap:anywhere;word-break:break-word;color:#0e8f8a}
 @media(max-width:520px){.info{grid-template-columns:1fr}}
 @media(min-width:700px){.g2{grid-template-columns:1fr 1fr}.tbs{flex-wrap:wrap;overflow-x:visible}}
-/* English mode: the wordmark translates to the same string as the small line under it,
+/* English and French: the wordmark translates to the same string as the small line under it,
    so drop that small line (and its break) and let the wordmark carry the header alone. */
-html[lang="en"] .bar b br,html[lang="en"] .bar b span{display:none}
-html[lang="en"] .bar b{font-size:13px}
-@media(max-width:340px){html[lang="en"] .bar b{font-size:12px}}
+html:not([lang="ar"]) .bar b br,html:not([lang="ar"]) .bar b span{display:none}
+html:not([lang="ar"]) .bar b{font-size:13px}
+@media(max-width:340px){html:not([lang="ar"]) .bar b{font-size:12px}}
+/* cooperation + request form */
+.coop-lead{font-size:17px;line-height:1.9;color:#33465e;margin:0 0 18px;max-width:760px}
+.coop-form{display:grid;grid-template-columns:1fr;gap:12px;background:#fff;border-radius:18px;padding:16px 18px;box-shadow:0 8px 22px rgba(0,0,0,.18);margin-top:6px}
+.frow{display:flex;flex-direction:column;gap:6px;min-width:0}
+.fl{font-size:14px;font-weight:700;color:#0e8f8a;line-height:1.6}
+.req{color:#e05575}
+.coop-form input,.coop-form select,.coop-form textarea{font-family:inherit;font-size:16px;color:var(--ink);background:#f1f6fb;border:1.5px solid #d6e5ea;border-radius:12px;padding:10px 12px;width:100%;min-width:0;box-sizing:border-box}
+.coop-form select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%230e8f8a' stroke-width='1.8'/%3E%3C/svg%3E");background-repeat:no-repeat}
+html[dir="rtl"] .coop-form select{background-position:left 14px center;padding-left:34px}
+html[dir="ltr"] .coop-form select{background-position:right 14px center;padding-right:34px}
+.coop-form input:focus,.coop-form select:focus,.coop-form textarea:focus{outline:none;border-color:var(--cyan);background:#fff;box-shadow:0 0 0 3px rgba(39,224,214,.18)}
+.coop-form select:disabled{opacity:.6}
+.coop-form textarea{resize:vertical;min-height:84px}
+.coop-form .bad{border-color:#e05575;background:#fff2f5}
+.coop-form button{align-self:flex-start;margin-top:2px}
+.fmsg{display:none;margin:0;font-size:15px;line-height:1.75;border-radius:12px}
+.fmsg.show{display:block;padding:10px 14px}
+.fmsg.err{background:#ffe9ee;color:#8a1f38}
+.fmsg.ok{background:#e6fbf4;color:#0b6b4f}
+.fmsg .faddr{display:block;margin-top:4px;font-weight:700}
+.fhint{font-size:14px;line-height:1.8;color:#4a5b70;margin:0}
+.fhint a{color:#0e8f8a;font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+@media(min-width:700px){.coop-form{grid-template-columns:1fr 1fr;padding:20px 22px;gap:14px}.coop-form .full{grid-column:1/-1}}
 </style>
 <script src="i18n.js"></script>
 </head>
@@ -239,6 +262,48 @@ html[lang="en"] .bar b{font-size:13px}
 <div class="counts rv"><div><b data-n="5">0</b><span>أجزاء في البرنامج</span></div><div><b data-n="8">0</b><span>مكاسب للمتدرب</span></div><div><b data-n="11">0</b><span>مجال تطبيق</span></div></div>
 </div></section>
 
+<section class="alt2" id="coop"><div class="wrap">
+<h2 class="rv">التعاون والشراكات</h2>
+<p class="sub rv">تدريب لطلاب ومتدربي المدارس والجامعات والشركات.</p>
+<p class="coop-lead rv">المركز العربي للنانو تكنولوجي بيتعاون مع المؤسسات التعليمية والصناعية على تدريب طلابها وخريجيها وموظفيها في النانوتكنولوجي وتطبيقاته. المحتوى بيتظبط على تخصص المؤسسة واحتياجها، والجزء الأول نظري وإجباري زي البرنامج العام.</p>
+<div class="cards3 rv">
+<div class="c3"><b>المدارس</b><p>برنامج لطلاب المدرسة حسب مرحلتهم التعليمية.</p></div>
+<div class="c3"><b>الجامعات</b><p>برنامج لطلاب البكالوريوس والدراسات العليا وخريجي الكليات العلمية.</p></div>
+<div class="c3"><b>الشركات</b><p>برنامج لموظفي قطاع الصناعة والمتدربين.</p></div>
+</div>
+<h3 class="rv" style="margin-top:28px">نموذج طلب التعاون</h3>
+<p class="sub rv">املا البيانات، والطلب هيوصلنا على إيميل المركز.</p>
+<form class="coop-form rv" id="coop-form" action="https://formsubmit.co/arabnanocenter@gmail.com" method="POST" novalidate>
+<input type="hidden" name="_subject" value="طلب تعاون وشراكة — {institution_type} — {institution}">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_honey" value="">
+<input type="hidden" name="_replyto" id="replyto" value="">
+<input type="hidden" name="_next" id="nexturl" value="">
+<input type="hidden" name="institution_type" id="h-type" value="">
+<input type="hidden" name="stage" id="h-stage" value="">
+<div class="frow"><label class="fl" for="ctype">نوع المؤسسة <span class="req">*</span></label>
+<select id="ctype"><option value="">اختر النوع</option><option value="school">مدرسة</option><option value="university">جامعة</option><option value="company">شركة (قطاع الصناعة)</option></select></div>
+<div class="frow"><label class="fl" for="stage">المرحلة التعليمية</label>
+<select id="stage" disabled><option value="">اختر نوع المؤسسة أولًا</option></select></div>
+<div class="frow"><label class="fl" for="institution">اسم المؤسسة (الجامعة / المدرسة / الشركة) <span class="req">*</span></label>
+<input id="institution" name="institution" type="text" autocomplete="organization"></div>
+<div class="frow"><label class="fl" for="count">عدد الطلاب أو المتدربين <span class="req">*</span></label>
+<input id="count" name="count" type="number" min="1" step="1" inputmode="numeric"></div>
+<div class="frow"><label class="fl" for="city">المدينة</label>
+<input id="city" name="city" type="text" autocomplete="address-level2"></div>
+<div class="frow"><label class="fl" for="email">الإيميل <span class="req">*</span></label>
+<input id="email" name="email" type="email" dir="ltr" autocomplete="email"></div>
+<div class="frow"><label class="fl" for="person">اسم المسؤول <span class="req">*</span></label>
+<input id="person" name="person" type="text" autocomplete="name"></div>
+<div class="frow full"><label class="fl" for="notes">ملاحظات</label>
+<textarea id="notes" name="notes" rows="3"></textarea></div>
+<div class="frow full"><button class="btn" type="submit">إرسال الطلب</button></div>
+<p class="fmsg full" id="fmsg" role="status" aria-live="polite"></p>
+<p class="fhint full">الطلب بيتبعت على إيميل المركز: <a href="mailto:arabnanocenter@gmail.com" id="coop-fallback" dir="ltr">arabnanocenter@gmail.com</a> — ولو النموذج مشتغلش، اضغط العنوان وهيتجهز إيميل بكل البيانات.</p>
+</form>
+</div></section>
+
 <section id="register"><div class="wrap">
 <h2 class="rv">التسجيل والاستفسار</h2>
 <p class="sub rv">التواصل مباشرة على الرقم أو البريد أو الواتساب.</p>
@@ -295,5 +360,187 @@ function draw(){cx.clearRect(0,0,W,H);
  requestAnimationFrame(draw)}
 if(!window.matchMedia('(prefers-reduced-motion:reduce)').matches)draw();else{for(var k=0;k<1;k++)draw=null}
 })();
+</script>
+<script>
+/* Cooperation request form: validates, posts to FormSubmit, confirms on return, mailto fallback. */
+(function(){
+var ADDR='arabnanocenter@gmail.com';
+var M={
+ar:{
+ needType:'اختر نوع المؤسسة الأول.',
+ needOrg:'اكتب اسم المؤسسة.',
+ needCount:'اكتب عدد الطلاب أو المتدربين.',
+ badCount:'عدد الطلاب أو المتدربين لازم يكون رقم أكبر من صفر.',
+ needEmail:'اكتب الإيميل.',
+ badEmail:'الإيميل مش مظبوط، اكتبه بالشكل ده: example@domain.com',
+ needPerson:'اكتب اسم المسؤول.',
+ missing:'لسه فيه حقول مطلوبة: ',
+ sentTitle:'تم إرسال الطلب.',
+ sentBody:'وصلنا طلبك على إيميل المركز. لو محتاج أي حاجة، اكتب لنا على:',
+ addrLabel:'إيميل المركز'
+},
+en:{
+ needType:'Choose the institution type first.',
+ needOrg:'Enter the institution name.',
+ needCount:'Enter the number of students or trainees.',
+ badCount:'The number of students or trainees must be greater than zero.',
+ needEmail:'Enter the email address.',
+ badEmail:'That email does not look right. Use the form name@domain.com',
+ needPerson:'Enter the contact person name.',
+ missing:'Still missing required fields: ',
+ sentTitle:'Request sent.',
+ sentBody:'Your request has reached the centre. If you need anything, write to:',
+ addrLabel:'Centre email'
+},
+fr:{
+ needType:"Choisissez d'abord le type d'établissement.",
+ needOrg:"Indiquez le nom de l'établissement.",
+ needCount:'Indiquez le nombre d’étudiants ou de stagiaires.',
+ badCount:'Le nombre d’étudiants ou de stagiaires doit être supérieur à zéro.',
+ needEmail:'Indiquez l’adresse e-mail.',
+ badEmail:'Cette adresse e-mail ne semble pas correcte. Utilisez la forme nom@domaine.com',
+ needPerson:'Indiquez le nom du responsable.',
+ missing:'Champs obligatoires encore vides : ',
+ sentTitle:'Demande envoyée.',
+ sentBody:'Votre demande est arrivée au centre. Pour toute question, écrivez à :',
+ addrLabel:'E-mail du centre'
+}};
+var STAGES={
+ school:[['pre','ما قبل الابتدائي'],['primary','الابتدائي'],['prep','الإعدادي'],['sec','الثانوي']],
+ university:[['bachelor','بكالوريوس'],['postgrad','دراسات عليا']],
+ company:[['staff','موظفون'],['trainees','متدربون']]
+};
+var TYPE_AR={school:'مدرسة',university:'جامعة',company:'شركة'};
+var LBL={type:'نوع المؤسسة',stage:'المرحلة التعليمية',org:'اسم المؤسسة',count:'عدد الطلاب أو المتدربين',city:'المدينة',email:'الإيميل',person:'اسم المسؤول',notes:'ملاحظات'};
+
+function $(id){return document.getElementById(id)}
+function lang(){return (window.NANO&&NANO.lang)||'ar'}
+function m(){return M[lang()]||M.ar}
+function val(id){var e=$(id);return e?e.value.trim():''}
+function labelOf(id){var l=document.querySelector('label[for="'+id+'"]');return l?l.textContent.replace('*','').trim():(LBL[id]||id)}
+
+var form=$('coop-form'),ctype=$('ctype'),stage=$('stage'),fmsg=$('fmsg'),fallback=$('coop-fallback');
+if(!form)return;
+
+function clearBad(){form.querySelectorAll('.bad').forEach(function(e){e.classList.remove('bad');e.removeAttribute('aria-invalid')})}
+function markBad(el){if(el){el.classList.add('bad');el.setAttribute('aria-invalid','true')}}
+
+function buildStage(){
+ var list=STAGES[ctype.value]||[], keep=stage.value;
+ stage.innerHTML='';
+ if(!list.length){
+  var o=document.createElement('option');o.value='';o.textContent='اختر نوع المؤسسة أولًا';stage.appendChild(o);
+  stage.disabled=true;return;
+ }
+ var ph=document.createElement('option');ph.value='';ph.textContent='اختر';stage.appendChild(ph);
+ list.forEach(function(s){var o=document.createElement('option');o.value=s[0];o.textContent=s[1];stage.appendChild(o)});
+ stage.disabled=false;
+ if(list.some(function(s){return s[0]===keep}))stage.value=keep;
+ if(window.NANO)NANO.apply(stage);
+}
+function stageAr(){
+ var list=STAGES[ctype.value]||[],v=stage.value;
+ for(var i=0;i<list.length;i++)if(list[i][0]===v)return list[i][1];
+ return '';
+}
+function typeAr(){return TYPE_AR[ctype.value]||''}
+
+function bodyLines(){
+ var lines=['طلب تعاون وشراكة — المركز العربي للنانو تكنولوجي',''];
+ lines.push(LBL.type+': '+(typeAr()||'-'));
+ var st=stageAr(); if(st)lines.push(LBL.stage+': '+st);
+ lines.push(LBL.org+': '+(val('institution')||'-'));
+ lines.push(LBL.count+': '+(val('count')||'-'));
+ if(val('city'))lines.push(LBL.city+': '+val('city'));
+ lines.push(LBL.email+': '+(val('email')||'-'));
+ lines.push(LBL.person+': '+(val('person')||'-'));
+ if(val('notes'))lines.push(LBL.notes+': '+val('notes'));
+ lines.push('');
+ lines.push('— أُرسل من صفحة التعاون والشراكة على موقع المركز العربي للنانو تكنولوجي.');
+ return lines;
+}
+function mailtoUrl(){
+ var subject='طلب تعاون وشراكة — '+(typeAr()||'-')+' — '+(val('institution')||'-');
+ return 'mailto:'+ADDR+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(bodyLines().join('\r\n'));
+}
+function syncFallback(){if(fallback)fallback.href=mailtoUrl()}
+function nextUrl(){
+ if(location.protocol==='file:')return '';
+ return location.origin+location.pathname+'#sent';
+}
+
+var last=null;
+function render(fn){last=fn;fn()}
+window.NANO_LANG=function(){if(last)last();syncFallback()};
+
+function showError(){
+ var missing=[],bad=[];
+ if(!ctype.value)missing.push('ctype');
+ if(!val('institution'))missing.push('institution');
+ if(!val('count'))missing.push('count');
+ if(!val('email'))missing.push('email');
+ if(!val('person'))missing.push('person');
+ clearBad();
+ missing.forEach(function(id){markBad($(id))});
+ if(val('count')&&!(Number(val('count'))>0)){bad.push(m().badCount);markBad($('count'))}
+ if(val('email')&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val('email'))){bad.push(m().badEmail);markBad($('email'))}
+ var parts=[];
+ if(missing.length)parts.push(m().missing+missing.map(labelOf).join(lang()==='ar'?'، ':', ')+'.');
+ parts=parts.concat(bad);
+ if(!parts.length)return false;
+ render(function(){
+  fmsg.className='fmsg full show err';
+  fmsg.textContent=parts.join(' ');
+ });
+ if(missing.length){var f=$(missing[0]);if(f)f.focus()}
+ return true;
+}
+
+function showSent(){
+ render(function(){
+  fmsg.className='fmsg full show ok';
+  fmsg.innerHTML='';
+  var a=document.createElement('strong');a.textContent=m().sentTitle;fmsg.appendChild(a);
+  var p=document.createElement('span');p.textContent=' '+m().sentBody;fmsg.appendChild(p);
+  var line=document.createElement('span');line.className='faddr';
+  var lab=document.createElement('span');lab.textContent=m().addrLabel+' ';
+  var addr=document.createElement('span');addr.dir='ltr';addr.textContent=ADDR;
+  line.appendChild(lab);line.appendChild(addr);fmsg.appendChild(line);
+ });
+}
+
+form.addEventListener('change',function(e){
+ if(e.target===ctype){buildStage();clearBad();fmsg.className='fmsg full';fmsg.textContent='';last=null}
+ syncFallback();
+});
+form.addEventListener('input',function(e){
+ if(e.target.classList.contains('bad')){e.target.classList.remove('bad');e.target.removeAttribute('aria-invalid')}
+ syncFallback();
+});
+form.addEventListener('submit',function(e){
+ if(showError()){e.preventDefault();return}
+ $('h-type').value=typeAr();
+ $('h-stage').value=stageAr();
+ $('replyto').value=val('email');
+ $('nexturl').value=nextUrl();
+ var subj=form.querySelector('input[name="_subject"]');
+ if(subj)subj.value='طلب تعاون وشراكة — '+(typeAr()||'-')+' — '+(val('institution')||'-');
+});
+if(fallback){
+ fallback.addEventListener('click',function(e){
+  if(showError()){e.preventDefault();return}
+  fallback.href=mailtoUrl();
+ });
+}
+buildStage();
+syncFallback();
+if(location.hash==='#sent'){
+ setTimeout(function(){
+  showSent();
+  var sec=$('coop'); if(sec)sec.scrollIntoView({block:'start'});
+ },120);
+}
+})();
+
 </script>
 </body></html>
