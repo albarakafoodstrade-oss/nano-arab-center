@@ -160,7 +160,7 @@ Object.assign(T,{
 "النانوتكنولوجي في مكافحة التصحر":"Nanotechnology in combating desertification",
 "التطبيقات الصناعية":"Industrial applications",
 "تحلية ومعالجة المياه":"Water desalination and treatment",
-"التطبيقات الطبية والبايولوجية":"Medical and biological applications",
+"التطبيقات الطبية والبيولوجية":"Medical and biological applications",
 "ماذا يستفيد المتدرب":"What the trainee gains",
 "ثمانية مكاسب في نهاية البرنامج.":"Eight outcomes at the end of the programme.",
 "في نهاية الدورة يحصل المتدرب على المحاضرات بصيغة البوربوينت.":"At the end of the course the trainee receives the lectures in PowerPoint format.",

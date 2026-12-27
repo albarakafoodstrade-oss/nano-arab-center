@@ -134,6 +134,11 @@ section#course{background:linear-gradient(160deg,#ffffff,#eef6fb 70%,#e9e4fb)}
 .card a{overflow-wrap:anywhere;word-break:break-word;color:#0e8f8a}
 @media(max-width:520px){.info{grid-template-columns:1fr}}
 @media(min-width:700px){.g2{grid-template-columns:1fr 1fr}.tbs{flex-wrap:wrap;overflow-x:visible}}
+/* English mode: the wordmark translates to the same string as the small line under it,
+   so drop that small line (and its break) and let the wordmark carry the header alone. */
+html[lang="en"] .bar b br,html[lang="en"] .bar b span{display:none}
+html[lang="en"] .bar b{font-size:13px}
+@media(max-width:340px){html[lang="en"] .bar b{font-size:12px}}
 </style>
 <script src="i18n.js"></script>
 </head>
@@ -207,7 +212,7 @@ section#course{background:linear-gradient(160deg,#ffffff,#eef6fb 70%,#e9e4fb)}
 <li>النانوتكنولوجي في مكافحة التصحر</li>
 <li>التطبيقات الصناعية</li>
 <li>تحلية ومعالجة المياه</li>
-<li>التطبيقات الطبية والبايولوجية</li>
+<li>التطبيقات الطبية والبيولوجية</li>
 </ul></div>
 </div></section>
 
